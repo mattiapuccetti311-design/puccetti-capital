@@ -126,7 +126,7 @@ function tv(el,kind,cfg){
 
 function home(){
   $("#rack").innerHTML=[0,1,2,3,4,5].map(i=>`<rect x="412" y="${58+i*38}" width="96" height="28" rx="5" fill="#0c4a72"/><circle cx="426" cy="${72+i*38}" r="4" fill="${i<2?"#ff7a5f":"#7fd3ee"}"/><path d="M442 ${72+i*38}h54" stroke="#4e87a8" stroke-width="4" stroke-linecap="round"/>`).join("");
-  $("#asof").textContent="Closing prices, data of "+day(L.updated);
+  $("#asof").textContent="Last automatic update: "+day(L.updated);
   $("#list").innerHTML=CO().map(c=>{const q=lv(c.t);return`<a class="row" href="#${c.t}">${av(c)}<span><b>${esc(c.n)}</b><span class="mut sm">${esc(c.role)}</span></span><span class="role sm">Data-centre link: <strong>${esc(c.expo)}</strong></span>${spark(q.h)}<span class="px n"><b>${money(q.p,q.cur)}</b><span class="sm ${cls(q.r1d)}">${has(q.r1d)?pct(q.r1d)+" on the day":day(q.d)}</span></span><span class="vw">${chip(c.view,VC[c.view])}</span></a>`}).join("");
   $("#steps").innerHTML=[["Deliver the water","Mains water or recycled waste water reaches the site.","American Water, Veolia"],["Treat it","Filters and chemistry stop scale, rust and bacteria.","Ecolab, Veralto, Kurita, Veolia"],["Move it to the heat","Pumps, meters and liquid-cooling units take it to the servers and back.","Xylem, Ecolab"]].map(x=>`<div><h3>${x[0]}</h3><p>${x[1]}</p><p><b>${x[2]}</b></p></div>`).join("");
   if(!$("#tvHome").dataset.on){$("#tvHome").dataset.on=1;tv($("#tvHome"),"market-quotes",{symbolsGroups:[{name:"Cooling water",symbols:CO().map(c=>({name:c.tv,displayName:c.n}))}],showSymbolLogo:true})}
@@ -157,7 +157,7 @@ function draw(c){const q=lv(c.t),box=$("#hist");if(!box)return;const all=q.h||[]
 
 function company(c){const q=lv(c.t);cur=c;
  $("#co").innerHTML=`<section style="padding-top:26px"><a href="#home">All companies</a><div class="top" style="margin-top:14px">${av(c)}<div><h1>${esc(c.n)}</h1><p class="mut">${esc(c.role)} · ${esc(c.c)}</p></div></div>
- <div class="two" style="margin-top:22px"><div><div class="price n">${money(q.p,q.cur)}</div><p><span class="${cls(q.r1d)}"><b>${pct(q.r1d)}</b></span> <span class="mut">at the close of ${day(q.d)}</span></p><div id="hist"></div></div><div><h3>Live</h3><div class="tv" id="tvCo" style="height:380px"></div></div></div>
+ <div class="two" style="margin-top:22px"><div><div class="price n">${money(q.p,q.cur)}</div><p><span class="${cls(q.r1d)}"><b>${pct(q.r1d)}</b></span> <span class="mut">latest update, ${day(q.d)}</span></p><div id="hist"></div></div><div><h3>Live</h3><div class="tv" id="tvCo" style="height:380px"></div></div></div>
  <dl class="facts">${[["Market value",big(q.mcap,q.cur)],["Price / earnings",has(q.pe??c.pe)?fx(q.pe??c.pe,1):"–"],["Dividend yield",has(q.yld??c.yld)?fx(q.yld??c.yld,1)+"%":"–"],[q.next?"Next results":"Our view",q.next?day(q.next):c.view]].map(f=>`<div><dt>${f[0]}</dt><dd class="n">${esc(f[1])}</dd></div>`).join("")}</dl>
  <div class="tabs" role="tablist">${Object.keys(TABS).map(t=>`<button role="tab" aria-selected="${t===tab}">${t}</button>`).join("")}</div><div id="pane" role="tabpanel"></div></section>`;
  const pane=()=>{$("#pane").innerHTML=TABS[tab](c,q);$$(".tabs button").forEach(b=>b.setAttribute("aria-selected",b.textContent===tab))};
