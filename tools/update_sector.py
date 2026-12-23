@@ -153,7 +153,13 @@ def company(c, old, start, rates):
 
 def judge(h, rs, basket, spx):
     """Weekly state of a measurable hypothesis; a gap under one point is too close to call."""
-    a, b = (basket, spx) if h["kind"] == "basket" else (rs.get(h["co"]), basket)
+    avg = lambda ts: sum(rs[t] for t in ts) / len(ts) if all(rs.get(t) is not None for t in ts) else None
+    if h["kind"] == "basket":
+        a, b = basket, spx
+    elif h["kind"] == "pair":
+        a, b = avg(h["a"]), avg(h["b"])
+    else:
+        a, b = rs.get(h["co"]), basket
     if a is None or b is None:
         return None
     gap = (a - b) * h["sign"]

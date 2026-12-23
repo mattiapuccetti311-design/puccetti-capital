@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <title>Puccetti Capital</title>
-<meta name="claude:search" content="Equity research app on six listed companies behind data-centre cooling water. Shows a watchlist, live price charts, financial statements, company history and managers, an analyst view and a weekly check of five investment hypotheses. White, blue and coral, in the style of a mobile investing app.">
+<meta name="claude:search" content="Equity research app on listed companies behind data-centre cooling water, grouped by continent and index. Has an investment simulator, live price charts, financial statements, company history and managers, an analyst view and a weekly check of five investment hypotheses. White, blue and coral, in the style of a mobile investing app.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Weekly research on the listed companies that supply, treat and move the cooling water of data centres. By Mattia Puccetti, BBA student at EDHEC Business School.">
 <meta name="theme-color" content="#ffffff">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
 <style>
-/* White app, one deep water blue, one cold tint, coral only for heat and losses. Always light, by choice. */
-:root{color-scheme:light;--bg:#fff;--ink:#08243a;--mut:#51687a;--line:#dbe6ec;--cold:#e3f3f8;--blue:#0060d0;--deep:#04314f;--hot:#d63a20;--up:#08764a;--r:18px}
+/* Research-house look: white pages, deep navy opening, serif titles. Always light, by choice. */
+:root{color-scheme:light;--bg:#fff;--ink:#08243a;--mut:#51687a;--line:#dbe6ec;--cold:#e3f3f8;--blue:#0060d0;--deep:#04314f;--hot:#d63a20;--up:#08764a;--r:10px}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,6vw,58px);line-height:1.03;font-weight:800;letter-spacing:-.03em;text-wrap:balance}
-h2{font-size:clamp(24px,3.4vw,32px);line-height:1.12;font-weight:800;letter-spacing:-.02em}h3{font-size:18px;line-height:1.3;font-weight:700}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,6vw,58px);line-height:1.05;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+h1,h2,.logo{font-family:"Source Serif 4",Georgia,serif}h2{font-size:clamp(24px,3.4vw,32px);line-height:1.15;font-weight:700;letter-spacing:-.01em}h3{font-size:18px;line-height:1.3;font-weight:700}
 p{max-width:68ch}a{color:var(--blue)}.mut{color:var(--mut)}small,.sm{font-size:14px}.up{color:var(--up)}.dn{color:var(--hot)}
 .n{font-variant-numeric:tabular-nums}.w{max-width:1180px;margin:auto;padding-inline:max(16px,env(safe-area-inset-left)) max(16px,env(safe-area-inset-right))}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}button{font:inherit;color:inherit;cursor:pointer}
@@ -31,44 +31,43 @@ p{max-width:68ch}a{color:var(--blue)}.mut{color:var(--mut)}small,.sm{font-size:1
 header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
 header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:62px}
 .logo{font-weight:800;font-size:19px;letter-spacing:-.02em;color:var(--ink);text-decoration:none;display:flex;gap:9px;align-items:center}
-.logo svg{width:26px;height:26px}
-nav a{color:var(--mut);text-decoration:none;font-weight:600;font-size:15px;display:flex;align-items:center;min-height:44px;padding:0 13px;border-radius:99px}
+.logo .mk{width:34px;height:34px;display:grid;place-items:center;background:var(--deep);color:#fff;font-size:15px;border-radius:5px}
+nav a{color:var(--mut);text-decoration:none;font-weight:600;font-size:15px;display:flex;align-items:center;min-height:44px;padding:0 13px;border-radius:6px}
 nav a[aria-current]{color:var(--blue);background:var(--cold)}nav{display:flex;gap:4px}
 #off{background:var(--hot);color:#fff;padding:10px 16px;text-align:center;font-weight:600}
-@media(max-width:760px){nav{position:fixed;z-index:6;inset:auto 0 0;background:#fff;border-top:1px solid var(--line);justify-content:space-around;padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:0}nav a{font-size:14px;padding:0 12px}}
+@media(max-width:760px){nav{position:fixed;z-index:6;inset:auto 0 0;background:#fff;border-top:1px solid var(--line);justify-content:space-around;padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:0}nav a{font-size:14px;padding:0 9px}}
 @media(min-width:761px){body{padding-bottom:0}}
 </style>
-<header><div class="w"><a class="logo" href="#home"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1C8 8 4 12 4 16.500a9 8.500 0 0 0 18 0C22 12 18 8 13 1z" fill="#0060d0"/><path d="M8 17h10M8 13.500h10" stroke="#fff" stroke-width="2"/></svg>Puccetti Capital</a>
-<nav aria-label="Main"><a href="#home">Sector</a><a href="#compare">Compare</a><a href="#thesis">Our thesis</a><a href="#about">About</a></nav></div></header>
+<header><div class="w"><a class="logo" href="#home"><span class="mk" aria-hidden="true">PC</span>Puccetti Capital</a>
+<nav aria-label="Main"><a href="#home">Sector</a><a href="#simulator">Simulator</a><a href="#compare">Compare</a><a href="#thesis">Thesis</a><a href="#about">About</a></nav></div></header>
 <div id="off" role="status" hidden>You are offline. Prices and charts need an internet connection.</div>
 <main>
 
 <style>
-.hero{background:var(--cold)}.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:36px;align-items:center;padding-block:44px}
-.hero p{font-size:18px;margin:16px 0 22px;max-width:46ch}.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;background:var(--blue);color:#fff;font-weight:700;text-decoration:none}
-.loop{width:100%;height:auto;display:block}.loop text{font:600 15px "Schibsted Grotesk",system-ui,sans-serif;fill:var(--ink)}
-.flow{fill:none;stroke-width:12;stroke-linecap:round}.dash{fill:none;stroke:#fff;stroke-width:3;stroke-dasharray:3 17;stroke-linecap:round;animation:f 1.4s linear infinite}@keyframes f{to{stroke-dashoffset:-20}}
+.hero{background:var(--deep);color:#fff}.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center;padding-block:52px}
+.hero p{font-size:18px;margin:18px 0 26px;max-width:48ch;color:#d7e5ee}.hero .btn+.btn{background:none;box-shadow:inset 0 0 0 1px #8fb3c8;margin-left:10px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:6px;background:#fff;color:var(--deep);font-weight:700;text-decoration:none}.hero .btn+.btn{color:#fff}
+.hero figure{margin:0}.hero figcaption{font-weight:600}.hero small{display:block;color:#b4cbd9;margin-top:8px}.hero svg{width:100%;height:250px;display:block;margin-top:8px}
+.key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px}.key div{border-top:1px solid var(--ink);padding:14px 0 22px}.key b{font:700 34px/1.1 "Source Serif 4",Georgia,serif;display:block}.key p{margin-top:6px}
+.grp{display:flex;justify-content:space-between;gap:12px;padding:11px 18px;background:#eff5f8;border-top:1px solid var(--line);font-size:14px;font-weight:600}.grp:first-child{border:0}.grp+.row{border-top:1px solid var(--line)}
+.reg{font-size:22px;margin:30px 0 10px;font-family:"Source Serif 4",Georgia,serif}
 section{padding-block:44px 0}.view>section:last-child{padding-bottom:56px}
 .hd{display:flex;justify-content:space-between;align-items:end;gap:8px 20px;flex-wrap:wrap;margin-bottom:16px}
 .list{border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .row{display:grid;grid-template-columns:44px minmax(0,1.5fr) minmax(0,1.3fr) 110px 120px 92px;gap:16px;align-items:center;padding:14px 18px;color:inherit;text-decoration:none;border-top:1px solid var(--line)}
 .row:first-child{border:0}.row:hover{background:#f5fafc}.row b{display:block;font-size:17px;line-height:1.25}.row .px{text-align:right}
-.av{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800;font-size:13px;background:var(--deep)}
-.chip{display:inline-block;border-radius:99px;padding:4px 11px;font-size:14px;font-weight:700;white-space:nowrap;background:#e8eef2;color:var(--ink)}
+.av{width:44px;height:44px;border-radius:8px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:11.5px;overflow:hidden;background:var(--deep)}
+.chip{display:inline-block;border-radius:5px;padding:4px 11px;font-size:14px;font-weight:700;white-space:nowrap;background:#e8eef2;color:var(--ink)}
 .chip.p{background:#d8f3e6;color:#045c38}.chip.c{background:#ffe3dc;color:#a02410}.chip.b{background:var(--cold);color:#00458f}
 .spark{width:110px;height:36px}
-@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr);padding-block:30px;gap:22px}.row{grid-template-columns:44px minmax(0,1fr) auto;gap:12px;padding:14px}.row .role,.row .spark,.row .vw{display:none}}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr);padding-block:34px;gap:30px}.hero .btn{padding:0 15px}.key{grid-template-columns:minmax(0,1fr)}.grp{padding:11px 14px}.row{grid-template-columns:44px minmax(0,1fr) auto;gap:12px;padding:14px}.row .role,.row .spark,.row .vw{display:none}}
 </style>
 <div class="view" data-v="home">
-<div class="hero"><div class="w"><div><h1>Underground wealth</h1><p>Everyone watches the chips. Few look at the water that keeps them cool. We follow six listed companies that supply, treat and move it, and check our own thesis every week.</p><a class="btn" href="#thesis">See this week's check</a></div>
-<svg class="loop" viewBox="0 0 560 330" role="img" aria-label="Cooling loop: cold water goes from the cooling tower to the servers, and hot water comes back">
-<path class="flow" d="M150 262H400" stroke="#0060d0"/><path class="flow" d="M400 92H150" stroke="#d63a20"/><path class="dash" d="M150 262H400"/><path class="dash" d="M400 92H150"/>
-<path d="M50 292 72 170 54 62H156L138 170l22 122z" fill="#04314f"/><path d="M62 104h86M69 140h72M71 180h69M65 220h82M57 260h97" stroke="#4e87a8" stroke-width="3"/><path d="M76 48c-9-13 9-17 0-30M105 48c-9-13 9-17 0-30M134 48c-9-13 9-17 0-30" fill="none" stroke="#6fa5bf" stroke-width="5" stroke-linecap="round"/>
-<rect x="398" y="42" width="124" height="250" rx="12" fill="#04314f"/><g id="rack"></g>
-<circle cx="275" cy="262" r="28" fill="#fff" stroke="#0060d0" stroke-width="6"/><path d="M265 248l22 14-22 14z" fill="#0060d0"/>
-<text x="275" y="72" text-anchor="middle">Hot water returns</text><text x="275" y="220" text-anchor="middle">Pump</text><text x="275" y="314" text-anchor="middle">Cold, treated water</text><text x="105" y="318" text-anchor="middle">Cooling tower</text><text x="460" y="318" text-anchor="middle">Servers</text></svg></div></div>
-<section class="w"><div class="hd"><h2>The six companies</h2><span class="mut sm" id="asof"></span></div><div class="list" id="list"></div></section>
-<section class="w"><div class="hd"><h2>Live prices</h2></div><div class="tv" id="tvHome"></div><p class="mut sm" style="margin-top:8px">Streamed by TradingView while each market is open. Free quotes from Paris and Tokyo can be 15 to 20 minutes late.</p></section>
+<div class="hero"><div class="w"><div><h1>Underground wealth</h1><p>Everyone watches the chips. Few look at the water that keeps them cool. We analyse the listed companies that supply, treat and move it, and test our own thesis every week.</p><a class="btn" href="#thesis">Read the thesis</a><a class="btn" href="#simulator">Open the simulator</a></div>
+<figure><figcaption id="heroT"></figcaption><svg id="heroC" role="img"></svg><small id="heroN"></small></figure></div></div>
+<section class="w"><h2 style="margin-bottom:16px">Why this sector</h2><div class="key"><div><b>560bn litres</b><p>Water used by the world's data centres in a year, according to the International Energy Agency. It includes the water used to make their electricity.</p></div><div><b>1,200bn litres</b><p>The agency's projection for 2030, more than double, as AI needs more computing.</p></div><div><b>The main risk</b><p>New sites can use closed loops, which refill far less often. That is bad for sellers of water, less so for sellers of treatment, pumps and heat exchangers.</p></div></div><p class="mut sm">Figures quoted in <a href="https://sencanada.ca/Content/Sen/Committee/451/RIDR/briefs/FarmCreditCanada_e.pdf" target="_blank" rel="noopener">a brief to the Senate of Canada</a>.</p></section>
+<section class="w"><div class="hd"><h2 id="count"></h2><span class="mut sm" id="asof"></span></div><div class="pill" id="regs" role="group" aria-label="Continent"></div><div id="list"></div></section>
+<section class="w"><div class="hd"><h2>Live prices</h2></div><div class="tv" id="tvHome"></div><p class="mut sm" style="margin-top:8px">Streamed by TradingView while each market is open. Free quotes from Europe and Asia can be 15 to 20 minutes late.</p></section>
 <section class="w"><div class="hd"><h2>Who does what in the loop</h2></div><div class="steps" id="steps"></div></section>
 </div>
 
@@ -79,7 +78,7 @@ section{padding-block:44px 0}.view>section:last-child{padding-bottom:56px}
 .top{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.top .av{width:60px;height:60px;font-size:16px}.top h1{font-size:clamp(30px,5vw,44px)}
 .price{font-size:clamp(40px,8vw,60px);font-weight:800;letter-spacing:-.03em;line-height:1.05}
 .tabs{display:flex;gap:4px;overflow-x:auto;position:sticky;top:calc(62px + env(safe-area-inset-top));background:#fff;z-index:4;padding-block:10px;margin-top:20px;border-bottom:1px solid var(--line);scrollbar-width:none}
-.tabs button,.pill button{flex:none;border:0;background:none;min-height:44px;padding:0 15px;border-radius:99px;font-weight:600;color:var(--mut)}.tabs [aria-selected=true],.pill [aria-pressed=true]{background:var(--ink);color:#fff}
+.tabs button,.pill button{flex:none;border:0;background:none;min-height:44px;padding:0 15px;border-radius:6px;font-weight:600;color:var(--mut)}.tabs [aria-selected=true],.pill [aria-pressed=true]{background:var(--ink);color:#fff}
 .pill{display:flex;gap:2px;margin-top:8px}.chart{width:100%;height:260px;display:block;touch-action:pan-y}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 44px}.two>div>*+*{margin-top:10px}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 24px;margin:24px 0 32px}.facts dt{color:var(--mut);font-size:14px}.facts dd{margin:0;font-weight:700;font-size:19px;overflow-wrap:anywhere}
@@ -93,16 +92,25 @@ table{border-collapse:collapse;width:100%}th,td{text-align:right;padding:12px 10
 @media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.chart{height:210px}}
 </style>
 <div class="view w" data-v="company" id="co" hidden></div>
+<style>
+.sim{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0}.sim label{font-weight:600;font-size:15px}.sim input,.sim select{display:block;width:100%;margin-top:6px;height:50px;padding:0 12px;font:600 17px "Schibsted Grotesk",system-ui,sans-serif;color:var(--ink);background:#fff;border:1px solid #8da5b4;border-radius:6px}
+.res{font:700 clamp(24px,4vw,36px)/1.2 "Source Serif 4",Georgia,serif;max-width:24em;text-wrap:balance}#simC{width:100%;height:380px;display:block;margin-top:14px}.lg{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;margin-top:8px}.lg span::before{content:"";display:inline-block;width:24px;border-top:3px solid var(--c);vertical-align:middle;margin-right:8px}.lg .da::before{border-top-style:dashed}
+@media(max-width:640px){.sim{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sim label:first-child{grid-column:1/-1}#simC{height:300px}}
+</style>
+<div class="view w" data-v="simulator" hidden><section><h1>What if you had invested?</h1><p style="margin-top:12px;font-size:18px">Choose a company, an amount and a starting year. The solid line is what really happened. The dashed lines show where analysts think it could go in the next 12 months.</p>
+<div class="sim"><label>Company<select id="sCo"></select></label><label>Amount in euros<input id="sAm" type="number" inputmode="decimal" min="1" max="100000000" step="any" value="1000"></label><label>Start of year<select id="sYr"></select></label></div>
+<p class="res n" id="simR" aria-live="polite"></p><svg id="simC" role="img"></svg><div class="lg"><span style="--c:#0060d0">Your investment</span><span style="--c:#8296a3">Same amount in the S&amp;P 500</span><span class="da" style="--c:#08764a">Highest target</span><span class="da" style="--c:#0060d0">Median target</span><span class="da" style="--c:#d63a20">Lowest target</span></div>
+<dl class="facts" id="simF"></dl><h2>How to read it</h2><p style="margin-top:10px">Everything is in euros, with dividends reinvested and before taxes and fees. The purchase is made at the last close before the year begins. The dashed lines use the lowest, median and highest analyst target of today, at today's exchange rate and without dividends. They are opinions, not forecasts we guarantee.</p><p style="margin-top:10px">One caution: we picked these companies knowing how they did. The past result of the whole group therefore looks better than what an investor could have chosen at the time.</p><p style="margin-top:10px" id="simN"></p></section></div>
 <div class="view w" data-v="compare" hidden><section><h1>Side by side</h1><p class="mut" style="margin:12px 0 20px">Prices in local currency. Margins and growth come from the last full year.</p><div class="scroll"><table id="cmp" class="n"></table></div></section></div>
-<div class="view w" data-v="thesis" hidden><section><h1>Our thesis, checked weekly</h1><p style="margin-top:14px;font-size:18px">Data centres need more cooling, and cooling needs clean water. We think the companies that treat and move this water will gain more than those that only deliver it. Five hypotheses put that to the test.</p></section><section><h2 style="margin-bottom:14px">Hypotheses</h2><div id="hyp"></div></section><section><h2 style="margin-bottom:14px">Weekly log</h2><div id="log"></div></section></div>
-<div class="view w" data-v="about" hidden><section class="two"><div><h1>How it works</h1><p>This is a research project by Mattia Puccetti, BBA student at EDHEC Business School in Nice. It covers one narrow sector in depth: listed companies with a role in the water that cools data centres.</p><h3>How we choose companies</h3><p>Listed, large enough to have analysts, and with a role in the cooling loop we can describe. If a company does not publish its data-centre sales, we say so.</p><h3>What each view means</h3><p><b>Positive:</b> we expect it to beat the average of the six. <b>Neutral:</b> about the same. <b>Cautious:</b> worse.</p><h3>How it stays up to date</h3><p>Live charts come from TradingView. Prices, statements, analyst targets and news come from Yahoo Finance after each market close. The state of each hypothesis is recorded every week, right or wrong.</p></div>
+<div class="view w" data-v="thesis" hidden><section><h1>Our thesis, checked weekly</h1><p style="margin-top:14px;font-size:18px">Data centres need more cooling, and cooling needs clean water. We think the companies that treat and move this water will gain more than those that only deliver it. Six hypotheses put that to the test.</p></section><section><h2 style="margin-bottom:14px">Hypotheses</h2><div id="hyp"></div></section><section><h2 style="margin-bottom:14px">Weekly log</h2><p class="mut" style="margin-bottom:14px">On 23 December 2026 we widened the coverage from six to fifteen companies and restarted the count from that day.</p><div id="log"></div></section></div>
+<div class="view w" data-v="about" hidden><section class="two"><div><h1>How it works</h1><p>This is a research project by Mattia Puccetti, BBA student at EDHEC Business School in Nice. It covers one narrow sector in depth: listed companies with a role in the water that cools data centres.</p><h3>How we choose companies</h3><p>Listed, large enough to have analysts, and with a role in the cooling loop we can describe. If a company does not publish its data-centre sales, we say so.</p><h3>What each view means</h3><p><b>Positive:</b> we expect it to beat the average of the group. <b>Neutral:</b> about the same. <b>Cautious:</b> worse.</p><h3>How it stays up to date</h3><p>Live charts come from TradingView. Prices, statements, analyst targets and news come from Yahoo Finance after each market close. The state of each hypothesis is recorded every week, right or wrong.</p></div>
 <div><h2>Limits</h2><p>These are the opinions of a student, not investment advice. No view takes your situation into account. Data can be late or wrong: check the company's own filings before any decision.</p><h2 style="padding-top:20px">Contact</h2><p><a href="mailto:mattiapuccetti311@gmail.com">mattiapuccetti311@gmail.com</a><br><a href="tel:+393500212839">+39 350 021 2839</a><br><a href="https://www.linkedin.com/in/mattia-puccetti-20a20a434" target="_blank" rel="noopener">LinkedIn</a></p></div></section></div>
 </main>
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
-const has=v=>v!=null,SYM={USD:"$",EUR:"€",JPY:"¥"},VC={Positive:"p",Neutral:"",Cautious:"c"},SC={"On track":"p",Confirmed:"p","Against us":"c",Rejected:"c",Open:"b"};
+const has=v=>v!=null,SYM={USD:"$",EUR:"€",JPY:"¥",SEK:"SEK ",CHF:"CHF ",INR:"₹"},VC={Positive:"p",Neutral:"",Cautious:"c"},SC={"On track":"p",Confirmed:"p","Against us":"c",Rejected:"c",Open:"b"};
 const fx=(v,d)=>v.toLocaleString("en-GB",{minimumFractionDigits:d,maximumFractionDigits:d});
 const money=(v,c,d=c==="JPY"?0:2)=>has(v)?(v<0?"−":"")+(SYM[c]||"")+fx(Math.abs(v),d):"–";
 const big=(v,c)=>{if(!has(v))return"–";const a=Math.abs(v),[k,u]=a>=1e12?[1e12,"tn"]:a>=1e9?[1e9,"bn"]:[1e6,"m"];return(v<0?"−":"")+(SYM[c]||"")+fx(a/k,a/k<100?1:0)+u};
@@ -114,7 +122,7 @@ const CO=()=>S.companies,lv=t=>L.co[t]||{};
 const chip=(t,c)=>`<span class="chip ${c||""}">${esc(t)}</span>`;
 const av=c=>`<span class="av" aria-hidden="true">${esc(c.t)}</span>`;
 // keep every hand-checked year; the automatic statements fill gaps and add newer years
-const fin=c=>{const m={};for(const [y,rev,op,ni,eps,dps,fcf] of c.fin)m[y]={y,rev,op,ni,eps,dps,fcf};for(const r of lv(c.t).fin||[]){m[r.y]={...r,...Object.fromEntries(Object.entries(m[r.y]||{}).filter(e=>has(e[1])))}}return Object.values(m).sort((a,b)=>a.y-b.y).slice(-6)};
+const fin=c=>{const m={};for(const [y,rev,op,ni,eps,dps,fcf] of c.fin||[])m[y]={y,rev,op,ni,eps,dps,fcf};for(const r of lv(c.t).fin||[]){m[r.y]={...r,...Object.fromEntries(Object.entries(m[r.y]||{}).filter(e=>has(e[1])))}}return Object.values(m).sort((a,b)=>a.y-b.y).slice(-6)};
 function path(h,w,H,p=4){const v=h.map(x=>x[1]),a=Math.min(...v),b=Math.max(...v),X=i=>p+i*(w-2*p)/(h.length-1),Y=y=>H-p-(y-a)/((b-a)||1)*(H-2*p);return{X,Y,d:h.map((x,i)=>(i?"L":"M")+X(i).toFixed(1)+" "+Y(x[1]).toFixed(1)).join("")}}
 function spark(h){h=(h||[]).slice(-14*(h.length>200?18:1));if(h.length<2)return'<span class="spark"></span>';return`<svg class="spark" viewBox="0 0 110 36" aria-hidden="true"><path d="${path(h,110,36).d}" fill="none" stroke="${h.at(-1)[1]>=h[0][1]?"#08764a":"#d63a20"}" stroke-width="2.500" stroke-linejoin="round"/></svg>`}
 
@@ -124,20 +132,60 @@ function tv(el,kind,cfg){
   const s=document.createElement("script");s.async=true;s.src=`https://s3.tradingview.com/external-embedding/embed-widget-${kind}.js`;s.text=JSON.stringify({colorTheme:"light",locale:"en",isTransparent:true,width:"100%",height:"100%",...cfg});
   s.onerror=()=>el.innerHTML="<p>The live chart could not load. Check your connection or ad blocker.</p>";el.firstChild.append(s)}
 
+let reg="All";
+const row=c=>{const q=lv(c.t);return`<a class="row" href="#${c.t}">${av(c)}<span><b>${esc(c.n)}</b><span class="mut sm">${esc(c.role)}</span></span><span class="role sm">Data-centre link: <strong>${esc(c.expo)}</strong></span>${spark(q.h)}<span class="px n"><b>${money(q.p,q.cur)}</b><span class="sm ${cls(q.r1y)}">${pct(q.r1y)} in 1 year</span></span><span class="vw">${chip(c.view,VC[c.view])}</span></a>`};
+function list(){$("#list").innerHTML=["Americas","Europe","Asia"].filter(r=>reg==="All"||r===reg).map(r=>`<h3 class="reg">${r}</h3><div class="list">${S.indices.filter(i=>i.reg===r).map(i=>{const b=L.bench?.[i.n];return`<div class="grp"><span>${esc(i.n)}</span>${b?`<span class="mut n">${esc(i.b)} ${pct(b.r1y)} in 1 year</span>`:""}</div>${CO().filter(c=>c.ix===i.n).map(row).join("")}`}).join("")}</div>`).join("")}
+
+// euro values, month end, dividends reinvested
+const at=(e,ym)=>{const x=e.find(p=>p[0].startsWith(ym));return x&&x[1]};
+function grow(cs,y,amt){ // equal parts in every company already listed at the start
+  const s=(y-1)+"-12",in_=cs.filter(c=>at(lv(c.t).e||[],s)),months=(L.spx.e||[]).map(p=>p[0]).filter(d=>d>=s),last={};
+  const line=months.map(d=>{let v=0;for(const c of in_){const p=at(lv(c.t).e,d.slice(0,7));if(p)last[c.t]=amt/in_.length*p/at(lv(c.t).e,s);v+=last[c.t]}return[d,v]});return{in_,line,last}}
+const bench=(y,amt)=>{const s=(y-1)+"-12",b=at(L.spx.e,s);return L.spx.e.filter(p=>p[0]>=s).map(p=>[p[0],amt*p[1]/b])};
+const nice=m=>{const k=10**Math.floor(Math.log10(m));return[1,2,2.5,5,10].map(x=>x*k).find(x=>m/x<=1)};
+const eur=v=>"€"+fx(v,v<100?2:0),sh=v=>v>=1e6?"€"+fx(v/1e6,v%1e6?1:0)+"m":v>=1e4?"€"+fx(v/1e3,v%1e3?1:0)+"k":"€"+fx(v,v<10&&v%1?1:0);
+function plot(svg,{a,b,t=[],ink="#51687a",grid="#dbe6ec",ca="#0060d0",cb="#8296a3",fmt=sh}){
+  const w=svg.clientWidth,H=svg.clientHeight,T=d=>+new Date(d),t0=T(a[0][0]),t1=t.length?T(t[0].d):T(a.at(-1)[0]),all=[...a,...b].map(p=>p[1]).concat(t.map(x=>x.v)),stp=nice(Math.max(...all)/4),mx=Math.ceil(Math.max(...all)/stp)*stp,l=54,rt=t.length?62:8,X=d=>l+(T(d)-t0)/(t1-t0)*(w-l-rt),Y=v=>12+(1-v/mx)*(H-42),D=p=>p.map((x,i)=>(i?"L":"M")+X(x[0]).toFixed(1)+" "+Y(x[1]).toFixed(1)).join("");
+  let o="";for(let v=0;v<=mx+stp/9;v+=stp)o+=`<path d="M${l} ${Y(v)}H${w-rt}" stroke="${grid}"/><text x="${l-8}" y="${Y(v)+5}" text-anchor="end">${fmt(v)}</text>`;
+  const y0=new Date(t0+864e6).getFullYear(),y1=new Date(t1).getFullYear(),k=Math.ceil((y1-y0+1)/Math.max(2,Math.floor((w-l-rt)/62)));for(let y=y0;y<=y1;y+=k){const x=Math.max(l,X(y+"-01-01"));if(x<w-rt+4)o+=`<text x="${x}" y="${H-6}" text-anchor="${x<l+20?"start":"middle"}">${y}</text>`}
+  const e=a.at(-1);if(t.length){const Ls=t.map(x=>({...x,y:Y(x.v)})).sort((p,q)=>p.y-q.y);let pr=-99;for(const x of Ls){x.ly=Math.max(x.y+5,pr+17);pr=x.ly}const ov=pr-(H-32);if(ov>0)Ls.forEach(x=>x.ly-=ov);
+    o+=`<path d="M${X(e[0])} ${Y(e[1])}L${X(t[0].d)} ${Ls[0].y}V${Ls.at(-1).y}Z" fill="#0060d0" opacity=".07"/><path d="M${X(e[0])} 12V${H-30}" stroke="${ink}" stroke-dasharray="2 4"/><text x="${X(e[0])-6}" y="22" text-anchor="end">Today</text>`+Ls.map(x=>`<path d="M${X(e[0])} ${Y(e[1])}L${X(x.d)} ${x.y}" fill="none" stroke="${x.c}" stroke-width="2.500" stroke-dasharray="7 6"/><text x="${w-rt+6}" y="${x.ly}" style="fill:${x.c};font-weight:700">${sh(x.v)}</text>`).join("")}
+  o+=`<path d="${D(b)}" fill="none" stroke="${cb}" stroke-width="2"/><path d="${D(a)}" fill="none" stroke="${ca}" stroke-width="3" stroke-linejoin="round"/><circle cx="${X(e[0])}" cy="${Y(e[1])}" r="5" fill="${ca}"/>`;
+  svg.setAttribute("viewBox",`0 0 ${w} ${H}`);svg.innerHTML=`<g font-size="14" style="fill:${ink}">${o}</g>`}
+function hero(){const y=+L.updated.slice(0,4)-4,g=grow(CO(),y,100),b=bench(y,100),x=g.line.at(-1)[1],z=b.at(-1)[1];
+  $("#heroT").textContent=`€100 invested at the start of ${y}: €${fx(x,0)} in our companies, €${fx(z,0)} in the S&P 500`;
+  plot($("#heroC"),{a:g.line,b,ink:"#b4cbd9",grid:"#1f4c69",ca:"#6fd0f0",cb:"#a9bcc8"});$("#heroC").setAttribute("aria-label",$("#heroT").textContent);
+  $("#heroN").textContent=`Blue: ${g.in_.length} of our companies, in equal parts. Grey: S&P 500. In euros, dividends reinvested. We chose the companies today, so the past looks better than it would have been in real life.`}
+function sim(first){const pick=$("#sCo"),yr=$("#sYr");
+  if(!pick.options.length){pick.innerHTML=`<option value="">All companies, equal parts</option>`+["Americas","Europe","Asia"].map(r=>`<optgroup label="${r}">${CO().filter(c=>c.reg===r).map(c=>`<option value="${esc(c.t)}">${esc(c.n)}</option>`).join("")}</optgroup>`).join("");pick.onchange=yr.onchange=$("#sAm").oninput=()=>sim()}
+  const cs=pick.value?CO().filter(c=>c.t===pick.value):CO(),now=+L.updated.slice(0,4),ys=[];for(let y=now;y>=2005;y--)if(cs.some(c=>at(lv(c.t).e||[],(y-1)+"-12")))ys.push(y);
+  const was=+yr.value||2020;yr.innerHTML=ys.map(y=>`<option>${y}</option>`).join("");yr.value=ys.includes(was)?was:ys.at(-1);
+  const y=+yr.value,amt=+$("#sAm").value;if(!(amt>=1&&amt<=1e8)){$("#simR").textContent="Enter an amount between €1 and €100,000,000.";return}
+  const g=grow(cs,y,amt),b=bench(y,amt),v=g.line.at(-1)[1],z=b.at(-1)[1],d=new Date(g.line.at(-1)[0]),yrs=(d-new Date(g.line[0][0]))/31557600000;d.setFullYear(d.getFullYear()+1);const dn=d.toISOString().slice(0,10);
+  const has3=g.in_.every(c=>has(lv(c.t).tm)&&has(lv(c.t).tl)&&has(lv(c.t).th)),P=k=>g.in_.reduce((s,c)=>s+g.last[c.t]*lv(c.t)[k]/lv(c.t).p,0),t=has3?[{d:dn,v:P("th"),c:"#08764a"},{d:dn,v:P("tm"),c:"#0060d0"},{d:dn,v:P("tl"),c:"#d63a20"}]:[];
+  $("#simR").innerHTML=`${eur(amt)} at the start of ${y} would be <span class="${cls(v-amt)}">${eur(v)}</span> today.`;
+  plot($("#simC"),{a:g.line,b,t});$("#simC").setAttribute("aria-label",$("#simR").textContent);
+  $("#simF").innerHTML=[["Gain or loss",(v<amt?"−":"+")+eur(Math.abs(v-amt)),v-amt],["Total return",pct(v/amt-1),v-amt],["Average per year",yrs>=1?pct((v/amt)**(1/yrs)-1):"–",v-amt],["Same amount in the S&P 500",eur(z)],...(t.length?[["Median target, in 12 months",eur(t[1].v),t[1].v-v],["Highest target",eur(t[0].v),t[0].v-v],["Lowest target",eur(t[2].v),t[2].v-v]]:[])].map(f=>`<div><dt>${f[0]}</dt><dd class="n ${has(f[2])?cls(f[2]):""}">${f[1]}</dd></div>`).join("");
+  $("#simN").textContent=pick.value?"":`In ${y}, ${g.in_.length} of our ${CO().length} companies were already listed. The amount is split equally among them and never rebalanced.`}
+const redraw=()=>{if(cur)draw(cur);else if(!$("[data-v=home]").hidden)hero();else if(!$("[data-v=simulator]").hidden)sim()};
+
 function home(){
-  $("#rack").innerHTML=[0,1,2,3,4,5].map(i=>`<rect x="412" y="${58+i*38}" width="96" height="28" rx="5" fill="#0c4a72"/><circle cx="426" cy="${72+i*38}" r="4" fill="${i<2?"#ff7a5f":"#7fd3ee"}"/><path d="M442 ${72+i*38}h54" stroke="#4e87a8" stroke-width="4" stroke-linecap="round"/>`).join("");
-  $("#asof").textContent="Last automatic update: "+day(L.updated);
-  $("#list").innerHTML=CO().map(c=>{const q=lv(c.t);return`<a class="row" href="#${c.t}">${av(c)}<span><b>${esc(c.n)}</b><span class="mut sm">${esc(c.role)}</span></span><span class="role sm">Data-centre link: <strong>${esc(c.expo)}</strong></span>${spark(q.h)}<span class="px n"><b>${money(q.p,q.cur)}</b><span class="sm ${cls(q.r1d)}">${has(q.r1d)?pct(q.r1d)+" on the day":day(q.d)}</span></span><span class="vw">${chip(c.view,VC[c.view])}</span></a>`}).join("");
-  $("#steps").innerHTML=[["Deliver the water","Mains water or recycled waste water reaches the site.","American Water, Veolia"],["Treat it","Filters and chemistry stop scale, rust and bacteria.","Ecolab, Veralto, Kurita, Veolia"],["Move it to the heat","Pumps, meters and liquid-cooling units take it to the servers and back.","Xylem, Ecolab"]].map(x=>`<div><h3>${x[0]}</h3><p>${x[1]}</p><p><b>${x[2]}</b></p></div>`).join("");
-  if(!$("#tvHome").dataset.on){$("#tvHome").dataset.on=1;tv($("#tvHome"),"market-quotes",{symbolsGroups:[{name:"Cooling water",symbols:CO().map(c=>({name:c.tv,displayName:c.n}))}],showSymbolLogo:true})}
+  hero();const R=["All","Americas","Europe","Asia"];
+  $("#count").textContent=CO().length+" companies, by continent and index";$("#asof").textContent="Last automatic update: "+day(L.updated);
+  $("#regs").innerHTML=R.map(x=>`<button aria-pressed="${x===reg}">${x}</button>`).join("");$$("#regs button").forEach(b=>b.onclick=()=>{reg=b.textContent;$$("#regs button").forEach(x=>x.setAttribute("aria-pressed",x===b));list()});list();
+  $("#steps").innerHTML=[["Deliver the water","Mains water or recycled waste water reaches the site.","American Water, Essential Utilities, Veolia"],["Treat it","Filters and chemistry stop scale, rust and bacteria.","Ecolab, Veralto, Kurita, Kemira, Organo, Thermax"],["Move it to the heat","Pumps, pipes, valves and heat exchangers take it to the servers and back.","Vertiv, Xylem, Alfa Laval, Watts Water, Georg Fischer, Ebara"]].map(x=>`<div><h3>${x[0]}</h3><p>${x[1]}</p><p><b>${x[2]}</b></p></div>`).join("");
+  if(!$("#tvHome").dataset.on){$("#tvHome").dataset.on=1;tv($("#tvHome"),"market-quotes",{symbolsGroups:["Americas","Europe","Asia"].map(r=>({name:r,symbols:CO().filter(c=>c.reg===r).map(c=>({name:c.tv,displayName:c.n}))})),showSymbolLogo:true})}
 }
 
+// a ratio is shown only when both figures exist and make sense
+const ratio=f=>[["Operating margin",x=>has(x.op)?x.op/x.rev:null,1],["Net margin",x=>x.ni/x.rev,1],["Return on equity",x=>x.eq>0&&x.eq>x.rev*.1?x.ni/x.eq:null,1],["Net debt / EBITDA",x=>x.ebitda>0&&has(x.debt)&&has(x.cash)?(x.debt-x.cash)/x.ebitda:null,0]].filter(r=>f.some(x=>has(r[1](x)))).map(r=>`<tr><td>${r[0]}</td>${f.map(x=>{const v=r[1](x);return`<td>${has(v)?r[2]?(v<0?"−":"")+fx(Math.abs(v*100),1)+"%":(v<0?"−":"")+fx(Math.abs(v),1)+"×":"–"}</td>`}).join("")}</tr>`).join("");
+const value=(c,q)=>{const g=CO().map(x=>lv(x.t).pe??x.pe).filter(has).sort((a,b)=>a-b),med=g[Math.floor(g.length/2)],p=q.pe??c.pe;return`<h2 style="margin-top:36px">Valuation and risk</h2>${has(p)?`<p style="margin-top:8px">It trades at ${fx(p,1)} times the earnings of the last 12 months. The median of the group is ${fx(med,1)}.</p>`:""}<dl class="facts">${[["Price / expected earnings",q.fpe>5?fx(q.fpe,1):null],["Company value / EBITDA",q.eve>0?fx(q.eve,1):null],["Price / book value",q.pb>0?fx(q.pb,1):null],["Beta (market = 1)",has(q.beta)?fx(q.beta,2):null],["Lowest in 52 weeks",has(q.lo)?money(q.lo,q.cur):null],["Highest in 52 weeks",has(q.hi)?money(q.hi,q.cur):null]].filter(x=>x[1]).map(x=>`<div><dt>${x[0]}</dt><dd class="n">${x[1]}</dd></div>`).join("")}</dl>`};
 const TABS={
 Overview:(c,q)=>`<dl class="facts">${[["Chief executive",c.ceo],["Head office",c.hq],["Founded",c.f],["Employees",has(q.emp)?fx(q.emp,0):"–"]].map(f=>`<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join("")}</dl>
 <div class="two"><div><h2>What it does</h2><p>${esc(c.what)}</p><h3 style="padding-top:12px">Link with data centres ${chip(c.expo,"b")}</h3><p>${esc(c.link)}</p></div><div><h2>History</h2><ul class="tl">${c.hist.map(h=>`<li><b>${h[0]}</b><span>${esc(h[1])}</span></li>`).join("")}</ul></div></div>`,
 Financials:(c,q)=>{const f=fin(c),cu=q.cur,l=f.at(-1),M=Math.max(...f.map(r=>r.rev)),bars=(k,t)=>{const v=f.filter(r=>has(r[k])),m=Math.max(...v.map(r=>Math.abs(r[k])));return v.length<2?"":`<div><h3>${t}</h3><div class="bars n">${v.map(r=>`<div><span>${big(r[k]*1e6,cu)}</span><i class="${r[k]<0?"neg":""}" style="height:${Math.abs(r[k])/m*72}%"></i><span class="mut">${r.y}</span></div>`).join("")}</div></div>`};
- const R=[["Revenue","rev",1],["Operating profit","op",1],["Net income","ni",1],["Free cash flow","fcf",1],["Total debt","debt",1],["Cash","cash",1],["Equity","eq",1],["Earnings per share","eps",0],["Dividend per share","dps",0]].filter(r=>f.some(x=>has(x[r[1]])));
- return`<div class="two" style="margin:26px 0">${bars("rev","Revenue")}${bars("ni","Net income")}</div><div class="scroll"><table class="n"><thead><tr><th>Year${c.fy?" (to March)":""}</th>${f.map(r=>`<th>${r.y}</th>`).join("")}</tr></thead><tbody>${R.map(r=>`<tr><td>${r[0]}</td>${f.map(x=>`<td>${r[2]?big(has(x[r[1]])?x[r[1]]*1e6:null,cu):money(x[r[1]],cu)}</td>`).join("")}</tr>`).join("")}<tr><td>Net margin</td>${f.map(x=>`<td>${fx(x.ni/x.rev*100,1)}%</td>`).join("")}</tr></tbody></table></div>`},
+ const R=[["Revenue","rev",1],["Operating profit","op",1],["Net income","ni",1],["EBITDA","ebitda",1],["Free cash flow","fcf",1],["Investment","capex",1],["Total debt","debt",1],["Cash","cash",1],["Equity","eq",1],["Earnings per share","eps",0],["Dividend per share","dps",0]].filter(r=>f.some(x=>has(x[r[1]])));
+ return`<div class="two" style="margin:26px 0">${bars("rev","Revenue")}${bars("ni","Net income")}</div><div class="scroll"><table class="n"><thead><tr><th>Year${c.fy||["6368","THERMAX"].includes(c.t)?" (to March)":""}</th>${f.map(r=>`<th>${r.y}</th>`).join("")}</tr></thead><tbody>${R.map(r=>`<tr><td>${r[0]}</td>${f.map(x=>`<td>${r[2]?big(has(x[r[1]])?x[r[1]]*1e6:null,cu):money(x[r[1]],cu)}</td>`).join("")}</tr>`).join("")}${ratio(f)}</tbody></table></div>${value(c,q)}`},
 "Our view":(c,q)=>`<div class="call" style="margin:26px 0">${chip(c.view,VC[c.view])}<p style="font-size:19px">${esc(c.why)}</p><p><b>What would change our mind.</b> ${esc(c.change)}</p></div><div class="two"><div><h2>Strong points</h2><ul class="pl">${c.plus.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div><div><h2>Weak points</h2><ul class="pl mi">${c.minus.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>`,
 Analysts:(c,q)=>{if(!has(q.tm))return`<p style="margin:28px 0">Analyst targets for ${esc(c.n)} arrive with the first automatic update.</p>`;const a=Math.min(q.tl,q.p),b=Math.max(q.th,q.p),X=v=>4+(v-a)/((b-a)||1)*92,up=q.tm/q.p-1,vt=q.votes;
  return`<h2 style="margin-top:28px">The median target is ${pct(up)} from the price</h2><p style="margin-top:8px">${q.na} analysts, 12-month targets. Their overall rating is <b>${esc(String(q.rec||"").replace("_"," "))}</b>; our view is <b>${esc(c.view.toLowerCase())}</b>.</p><div class="rng n"><i class="now" style="left:${X(q.p)}%"></i><span style="left:clamp(56px,${X(q.p)}%,100% - 56px);top:-36px">Price ${money(q.p,q.cur)}</span><i style="left:${X(q.tm)}%"></i><span style="left:clamp(64px,${X(q.tm)}%,100% - 64px);top:22px">Median ${money(q.tm,q.cur)}</span></div><dl class="facts">${[["Lowest target",money(q.tl,q.cur)],["Median target",money(q.tm,q.cur)],["Highest target",money(q.th,q.cur)],["Analysts",q.na]].map(f=>`<div><dt>${f[0]}</dt><dd class="n">${f[1]}</dd></div>`).join("")}</dl>${vt?`<div class="scroll"><table class="n"><thead><tr><th>Strong buy</th><th>Buy</th><th>Hold</th><th>Sell</th><th>Strong sell</th></tr></thead><tbody><tr>${vt.map(v=>`<td>${v}</td>`).join("")}</tr></tbody></table></div>`:""}`},
@@ -156,7 +204,7 @@ function draw(c){const q=lv(c.t),box=$("#hist");if(!box)return;const all=q.h||[]
  box.querySelectorAll("button").forEach(b=>b.onclick=()=>{rng=b.textContent;draw(c)})}
 
 function company(c){const q=lv(c.t);cur=c;
- $("#co").innerHTML=`<section style="padding-top:26px"><a href="#home">All companies</a><div class="top" style="margin-top:14px">${av(c)}<div><h1>${esc(c.n)}</h1><p class="mut">${esc(c.role)} · ${esc(c.c)}</p></div></div>
+ $("#co").innerHTML=`<section style="padding-top:26px"><a href="#home">All companies</a><div class="top" style="margin-top:14px">${av(c)}<div><h1>${esc(c.n)}</h1><p class="mut">${esc(c.role)} · ${esc(c.c)} · ${esc(c.ix)}</p></div></div>
  <div class="two" style="margin-top:22px"><div><div class="price n">${money(q.p,q.cur)}</div><p><span class="${cls(q.r1d)}"><b>${pct(q.r1d)}</b></span> <span class="mut">latest update, ${day(q.d)}</span></p><div id="hist"></div></div><div><h3>Live</h3><div class="tv" id="tvCo" style="height:380px"></div></div></div>
  <dl class="facts">${[["Market value",big(q.mcap,q.cur)],["Price / earnings",has(q.pe??c.pe)?fx(q.pe??c.pe,1):"–"],["Dividend yield",has(q.yld??c.yld)?fx(q.yld??c.yld,1)+"%":"–"],[q.next?"Next results":"Our view",q.next?day(q.next):c.view]].map(f=>`<div><dt>${f[0]}</dt><dd class="n">${esc(f[1])}</dd></div>`).join("")}</dl>
  <div class="tabs" role="tablist">${Object.keys(TABS).map(t=>`<button role="tab" aria-selected="${t===tab}">${t}</button>`).join("")}</div><div id="pane" role="tabpanel"></div></section>`;
@@ -165,18 +213,18 @@ function company(c){const q=lv(c.t);cur=c;
  tv($("#tvCo"),"symbol-overview",{symbols:[[c.n,c.tv+"|1D"]],chartOnly:false,autosize:true,chartType:"area",dateRanges:["1d|1","5d|5","1m|30","12m|1D","60m|1W"],scalePosition:"right",valuesTracking:"1",changeMode:"price-and-percent"})}
 
 function compare(){const g=c=>{const f=fin(c),a=f.at(-1),b=f.at(-2);return[a.rev/b.rev-1,a.ni/a.rev]};
- $("#cmp").innerHTML=`<thead><tr><th>Company</th><th>Our view</th><th>Price</th><th>1 year</th><th>Median<br>target</th><th>P/E</th><th>Yield</th><th>Revenue<br>growth</th><th>Net<br>margin</th><th>Data-centre<br>link</th></tr></thead><tbody>${CO().map(c=>{const q=lv(c.t),[gr,m]=g(c);return`<tr><td><a href="#${c.t}"><b>${esc(c.n)}</b></a></td><td>${chip(c.view,VC[c.view])}</td><td>${money(q.p,q.cur)}</td><td class="${cls(q.r1y)}">${pct(q.r1y)}</td><td class="${has(q.tm)?cls(q.tm-q.p):""}">${has(q.tm)?pct(q.tm/q.p-1):"–"}</td><td>${fx(q.pe??c.pe,1)}</td><td>${fx(q.yld??c.yld,1)}%</td><td>${pct(gr)}</td><td>${fx(m*100,1)}%</td><td>${esc(c.expo)}</td></tr>`}).join("")}</tbody>`}
+ $("#cmp").innerHTML=`<thead><tr><th>Company</th><th>Our view</th><th>Price</th><th>1 year</th><th>Median<br>target</th><th>P/E</th><th>Yield</th><th>Revenue<br>growth</th><th>Net<br>margin</th><th>Data-centre<br>link</th></tr></thead><tbody>${CO().map(c=>{const q=lv(c.t),[gr,m]=g(c);return`<tr><td><a href="#${c.t}"><b>${esc(c.n)}</b></a></td><td>${chip(c.view,VC[c.view])}</td><td>${money(q.p,q.cur)}</td><td class="${cls(q.r1y)}">${pct(q.r1y)}</td><td class="${has(q.tm)?cls(q.tm-q.p):""}">${has(q.tm)?pct(q.tm/q.p-1):"–"}</td><td>${has(q.pe??c.pe)?fx(q.pe??c.pe,1):"–"}</td><td>${has(q.yld??c.yld)?fx(q.yld??c.yld,1)+"%":"–"}</td><td>${pct(gr)}</td><td>${fx(m*100,1)}%</td><td>${esc(c.expo)}</td></tr>`}).join("")}</tbody>`}
 
 function thesis(){const ck=Object.fromEntries((L.checks||[]).map(x=>[x.id,x]));
  $("#hyp").innerHTML=S.hyp.map(h=>{const k=ck[h.id],st=h.kind==="manual"?h.status:k?.state||"Open";return`<div class="hy"><h3>${esc(h.t)}</h3>${chip(st,SC[st])}<p>${esc(h.d)}</p><p class="mut sm">${h.kind==="manual"?esc(h.note):k?`Gap since ${day(S.start)}: ${pct(k.gap)}.`:`Measured from ${day(S.start)}.`} Final answer by ${day(h.due)}.</p></div>`}).join("");
- $("#log").innerHTML=W.weeks.length?W.weeks.map(w=>{const e=CO().map(c=>[c.n,w.ret[c.t]]).filter(x=>has(x[1])).sort((a,b)=>b[1]-a[1]);return`<div class="hy"><h3>Week to ${day(w.d)}</h3><b class="n ${cls(w.basket)}">${pct(w.basket)}</b><p>The six companies moved ${pct(w.basket)} on average, against ${pct(w.spx)} for the S&amp;P 500.${e.length>1?` Best: ${esc(e[0][0])} (${pct(e[0][1])}). Worst: ${esc(e.at(-1)[0])} (${pct(e.at(-1)[1])}).`:""}</p>${S.notes[w.w]?`<p><b>Our comment.</b> ${esc(S.notes[w.w])}</p>`:""}<p>${w.checks.map(k=>chip((S.hyp.find(h=>h.id===k.id)?.t||k.id)+": "+k.state.toLowerCase(),SC[k.state])).join(" ")}</p></div>`}).join(""):`<p>Tracking starts from the closing prices of ${day(S.start)}. The first weekly entry appears after the first automatic update.</p>`}
+ $("#log").innerHTML=W.weeks.length?W.weeks.map(w=>{const e=CO().map(c=>[c.n,w.ret[c.t]]).filter(x=>has(x[1])).sort((a,b)=>b[1]-a[1]);return`<div class="hy"><h3>Week to ${day(w.d)}</h3><b class="n ${cls(w.basket)}">${pct(w.basket)}</b><p>The companies we follow moved ${pct(w.basket)} on average, against ${pct(w.spx)} for the S&amp;P 500.${e.length>1?` Best: ${esc(e[0][0])} (${pct(e[0][1])}). Worst: ${esc(e.at(-1)[0])} (${pct(e.at(-1)[1])}).`:""}</p>${S.notes[w.w]?`<p><b>Our comment.</b> ${esc(S.notes[w.w])}</p>`:""}<p>${w.checks.map(k=>chip((S.hyp.find(h=>h.id===k.id)?.t||k.id)+": "+k.state.toLowerCase(),SC[k.state])).join(" ")}</p></div>`}).join(""):`<p>Tracking starts from the closing prices of ${day(S.start)}. The first weekly entry appears after the first automatic update.</p>`}
 
-function route(){const h=decodeURIComponent(location.hash.slice(1))||"home",c=CO().find(x=>x.t===h),v=c?"company":["home","compare","thesis","about"].includes(h)?h:"home";
+function route(){const h=decodeURIComponent(location.hash.slice(1))||"home",c=CO().find(x=>x.t===h),v=c?"company":["home","simulator","compare","thesis","about"].includes(h)?h:"home";
  $$(".view").forEach(e=>e.hidden=e.dataset.v!==v);$$("nav a").forEach(a=>a.hash==="#"+(c?"home":v)?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
- cur=null;if(c){tab="Overview";company(c)}else({home,compare,thesis})[v]?.();document.title=(c?c.n+" · ":"")+"Puccetti Capital";scrollTo(0,0)}
+ cur=null;if(c){tab="Overview";company(c)}else({home,simulator:sim,compare,thesis})[v]?.();document.title=(c?c.n+" · ":"")+"Puccetti Capital";scrollTo(0,0)}
 const net=()=>$("#off").hidden=navigator.onLine;addEventListener("online",net);addEventListener("offline",net);net();
 const get=f=>fetch("data/"+f+".json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error(f);return r.json()});
-Promise.all(["sector","live","weekly"].map(get)).then(r=>{[S,L,W]=r;route();addEventListener("hashchange",route);let t;addEventListener("resize",()=>{clearTimeout(t);t=setTimeout(()=>cur&&draw(cur),150)})}).catch(()=>{$("#off").textContent="The data could not load. Check your connection and reload the page.";$("#off").hidden=false});
+Promise.all(["sector","live","weekly"].map(get)).then(r=>{[S,L,W]=r;route();addEventListener("hashchange",route);let t;addEventListener("resize",()=>{clearTimeout(t);t=setTimeout(redraw,150)})}).catch(()=>{$("#off").textContent="The data could not load. Check your connection and reload the page.";$("#off").hidden=false});
 if("serviceWorker"in navigator&&location.hostname.endsWith("github.io"))navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
 </script>

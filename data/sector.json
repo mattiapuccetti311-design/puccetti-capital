@@ -45,7 +45,7 @@
     ]
    ],
    "plus": [
-    "The clearest data-centre growth of the six, and the company reports it as a separate line",
+    "Data-centre growth is strong, and the company reports it inside a separate line",
     "Operating margin up from 13.0% in 2022 to 18.4% in 2025",
     "Service and chemistry are bought again every year, not once per building"
    ],
@@ -55,7 +55,7 @@
     "Rivals in liquid cooling are large and well funded"
    ],
    "view": "Neutral",
-   "why": "The best business in the sector for this theme, at the highest price. We would rather wait for a lower multiple than pay for several years of perfect growth.",
+   "why": "An excellent business for this theme, at a high price. We would rather wait for a lower multiple than pay for several years of perfect growth.",
    "change": "More positive if Global High-Tech keeps growing above 40% while the share price stays flat. More negative if CoolIT orders slow.",
    "fin": [
     [
@@ -307,7 +307,7 @@
     "Sensitive to interest rates and to unhappy regulators"
    ],
    "view": "Cautious",
-   "why": "A solid company, but the shares already trade above what the median analyst thinks they are worth, and the link with data centres is the weakest of the six.",
+   "why": "A solid company, but the shares already trade above what the median analyst thinks they are worth, and the link with data centres is among the weakest here.",
    "change": "More positive below about $135, or if the company starts to disclose data-centre contracts.",
    "fin": [
     [
@@ -406,7 +406,7 @@
     ]
    ],
    "plus": [
-    "Operating margin of 23%, the highest of the six",
+    "Operating margin of 23%, the highest of the group",
     "About 60% of Water Quality revenue is recurring",
     "Free cash flow above $1bn in 2025"
    ],
@@ -544,11 +544,19 @@
    "reg": "Americas",
    "ix": "S&P 500",
    "fin": [],
-   "plus": [],
-   "minus": [],
-   "view": "Neutral",
-   "why": "",
-   "change": ""
+   "plus": [
+    "Sales up from $5.7bn in 2022 to $10.2bn in 2025; $14.65bn expected in 2026",
+    "Operating margin up from 4.0% to 18.5% in three years",
+    "Median analyst target far above the price, from 30 analysts"
+   ],
+   "minus": [
+    "Moves about twice as much as the market (beta of 2.2)",
+    "Depends on the spending of a few very large customers",
+    "It no longer publishes its order figures each quarter"
+   ],
+   "view": "Positive",
+   "why": "The most direct way to own data-centre cooling, with sales and margins both rising. The price has lagged the results in 2026. It is also the most volatile share of the group, so it suits a small position.",
+   "change": "More negative if customers delay orders or the operating margin stops rising."
   },
   {
    "t": "WTS",
@@ -597,11 +605,19 @@
    "ix": "US mid caps",
    "people": [],
    "fin": [],
-   "plus": [],
-   "minus": [],
+   "plus": [
+    "Operating profit up every year since 2022, with a 19% margin in 2025",
+    "More cash than debt at the end of 2025",
+    "Data centres are already a high single-digit share of sales"
+   ],
+   "minus": [
+    "About 27 times earnings after a strong year",
+    "New construction, its main market, is still weak",
+    "Seven of ten analysts say hold"
+   ],
    "view": "Neutral",
-   "why": "",
-   "change": ""
+   "why": "A very well run company with almost no net debt and a growing data-centre business. After a rise of about 29% in 2026, the price already reflects much of that.",
+   "change": "More positive after a fall in the price, or if data centres pass 10% of sales."
   },
   {
    "t": "WTRG",
@@ -650,11 +666,20 @@
    "ix": "US mid caps",
    "people": [],
    "fin": [],
-   "plus": [],
-   "minus": [],
-   "view": "Neutral",
-   "why": "",
-   "change": ""
+   "plus": [
+    "One of the few utilities with a water plant designed for a data centre",
+    "Dividend yield of about 3%",
+    "Earnings per share up every year since 2022"
+   ],
+   "minus": [
+    "The price is above every analyst target",
+    "Free cash flow is negative every year because of investment",
+    "Debt of $8.3bn, more than six times EBITDA",
+    "If the merger fails, the shares could fall"
+   ],
+   "view": "Cautious",
+   "why": "The price is above the highest analyst target and now follows the merger with American Water more than the business. The data-centre project is real but starts in 2029.",
+   "change": "More positive if the project is confirmed with a named customer, or if the price falls below $41."
   },
   {
    "t": "VIE",
@@ -706,7 +731,7 @@
     "Revenue has been flat since 2023"
    ],
    "view": "Positive",
-   "why": "Steady profit growth, a dividend above 4% and a real contract in reuse, at half the multiple of Ecolab. The data-centre part comes as an extra, not as the reason the price holds.",
+   "why": "Steady profit growth, a dividend above 4% and a real contract in reuse, at about half the multiple of Ecolab. The data-centre part comes as an extra, not as the reason the price holds.",
    "change": "More negative if the first Amazon site slips beyond 2027 or the group misses its 2026 targets.",
    "fin": [
     [
@@ -830,11 +855,19 @@
    "reg": "Europe",
    "ix": "OMX Stockholm 30",
    "fin": [],
-   "plus": [],
-   "minus": [],
+   "plus": [
+    "Data-centre orders close to SEK 7bn to 8bn a year",
+    "Operating margin up from 12.4% in 2022 to 16.9% in 2025",
+    "Order book just below SEK 60bn, a record"
+   ],
+   "minus": [
+    "Shipping orders are cyclical and very high today",
+    "About 28 times earnings",
+    "Heavy investment needed: about SEK 4bn a year"
+   ],
    "view": "Neutral",
-   "why": "",
-   "change": ""
+   "why": "Strong products and record orders. But shipbuilding, which drives a large part of those orders, is also at a peak, and the shares trade at about 28 times earnings.",
+   "change": "More positive if data-centre orders reach SEK 8bn a year while shipping stays stable."
   },
   {
    "t": "GF",
@@ -896,11 +929,19 @@
    "reg": "Europe",
    "ix": "Switzerland, mid caps",
    "fin": [],
-   "plus": [],
-   "minus": [],
+   "plus": [
+    "Liquid-cooling orders doubled in the first half of 2026",
+    "Organic growth of 12.5% in the second quarter",
+    "Now a focused company, after selling two divisions"
+   ],
+   "minus": [
+    "Data centres bring only about CHF 20m in six months",
+    "CHF 2.0bn of debt at the end of 2025, and negative equity after the Uponor purchase",
+    "Free cash flow close to zero in 2025"
+   ],
    "view": "Neutral",
-   "why": "",
-   "change": ""
+   "why": "The new strategy makes sense and orders are growing, but the balance sheet is stretched and data centres are only about 1% of sales. We need to see debt fall first.",
+   "change": "More positive if net debt falls clearly in the 2026 results. More negative if free cash flow stays near zero."
   },
   {
    "t": "KEMIRA",
@@ -958,11 +999,19 @@
    "reg": "Europe",
    "ix": "Nasdaq Helsinki",
    "fin": [],
-   "plus": [],
-   "minus": [],
-   "view": "Neutral",
-   "why": "",
-   "change": ""
+   "plus": [
+    "Dividend yield of about 4.8%",
+    "Moderate debt: 1.5 times EBITDA",
+    "A new base in US cooling-tower treatment"
+   ],
+   "minus": [
+    "Revenue down from €3.6bn in 2022 to €2.8bn in 2025",
+    "Lowest operating margin in years in Q3 2026",
+    "No published data-centre figure"
+   ],
+   "view": "Cautious",
+   "why": "Sales and margins have been falling and raw materials cost more. The move into cooling-water services is a good idea, but it is too small to change the results soon.",
+   "change": "More positive if margins recover for two quarters in a row."
   },
   {
    "t": "6370",
@@ -1134,11 +1183,19 @@
    "reg": "Asia",
    "ix": "Nikkei 225",
    "fin": [],
-   "plus": [],
-   "minus": [],
-   "view": "Neutral",
-   "why": "",
-   "change": ""
+   "plus": [
+    "Revenue and operating profit up every year since 2022",
+    "Says it is number one in Japan in standard pumps and cooling towers",
+    "Median analyst target well above the price, from 12 analysts"
+   ],
+   "minus": [
+    "Free cash flow was negative in 2025 because of heavy investment",
+    "Data centres are not yet a large share of revenue",
+    "Yen shares: a euro investor also carries currency risk"
+   ],
+   "view": "Positive",
+   "why": "Steady growth, a reasonable price of about 16 times earnings and three products a cooling system needs: pumps, chillers and towers. Chip-factory equipment adds a second engine.",
+   "change": "More negative if data-centre orders slow or if the heavy investment does not turn into cash."
   },
   {
    "t": "6368",
@@ -1153,7 +1210,7 @@
    "expo": "Low",
    "link": "Organo works one step before the data centre: its ultrapure water plants serve the factories that make AI chips, above all in Taiwan. We found no figure on sales to data centres.",
    "what": "Organo designs, builds and maintains plants that produce ultrapure water for semiconductor factories, and sells treatment chemicals and filters.",
-   "ceo": "",
+   "ceo": "Masayuki Yamada",
    "ceoRole": "President",
    "hist": [
     [
@@ -1179,11 +1236,19 @@
    "ix": "Tokyo, outside the Nikkei",
    "people": [],
    "fin": [],
-   "plus": [],
-   "minus": [],
+   "plus": [
+    "Operating margin of 21.2%, up from 11.5% three years before",
+    "About 16 times earnings",
+    "Strong position in ultrapure water for Taiwan"
+   ],
+   "minus": [
+    "Depends on the investment plans of a few chip makers",
+    "Shares down about 27% in 2026",
+    "No direct data-centre figure and very few analysts"
+   ],
    "view": "Neutral",
-   "why": "",
-   "change": ""
+   "why": "Excellent margins at a fair price. But this is a bet on chip factories, not on data-centre cooling, and only two analysts publish a target. The fall in 2026 shows how fast the mood can change.",
+   "change": "More positive if orders keep growing in the results to March 2027."
   },
   {
    "t": "THERMAX",
@@ -1241,26 +1306,50 @@
    "reg": "Asia",
    "ix": "India, NSE",
    "fin": [],
-   "plus": [],
-   "minus": [],
-   "view": "Neutral",
-   "why": "",
-   "change": ""
+   "plus": [
+    "First US data-centre cooling order, worth over $20m",
+    "Order book of ₹142.5bn, up 16% in a year",
+    "Cooling that runs on waste heat has few rivals"
+   ],
+   "minus": [
+    "About 52 times earnings",
+    "Free cash flow negative in three of the last four years",
+    "US permits are delaying new projects"
+   ],
+   "view": "Cautious",
+   "why": "The data-centre story is credible, but the price asks for a lot: more than 50 times earnings while US projects are late and cash flow is negative.",
+   "change": "More positive if a second US order is signed and margins recover."
   }
  ],
  "hyp": [
   {
    "id": "H1",
    "t": "Cooling water beats the broad market",
-   "d": "An equal-weight basket of our six companies does better than the S&P 500, dividends included.",
+   "d": "An equal-weight basket of all the companies we follow does better than the S&P 500, dividends included.",
    "kind": "basket",
+   "sign": 1,
+   "due": "2027-06-30"
+  },
+  {
+   "id": "H6",
+   "t": "The closer to the server, the higher the return",
+   "d": "Vertiv and Ecolab, which cool the servers, do better than American Water and Essential Utilities, which deliver the water.",
+   "kind": "pair",
+   "a": [
+    "VRT",
+    "ECL"
+   ],
+   "b": [
+    "AWK",
+    "WTRG"
+   ],
    "sign": 1,
    "due": "2027-06-30"
   },
   {
    "id": "H2",
    "t": "Xylem's fall was too much",
-   "d": "Xylem does better than the average of the six as late projects turn into revenue.",
+   "d": "Xylem does better than the average of the group as late projects turn into revenue.",
    "kind": "stock",
    "co": "XYL",
    "sign": 1,
@@ -1269,7 +1358,7 @@
   {
    "id": "H3",
    "t": "American Water is fully priced",
-   "d": "American Water does worse than the average of the six.",
+   "d": "American Water does worse than the average of the group.",
    "kind": "stock",
    "co": "AWK",
    "sign": -1,
