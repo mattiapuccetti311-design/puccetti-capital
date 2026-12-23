@@ -1,4 +1,4 @@
-"""Data for Puccetti Capital Research: six listed companies in data-centre cooling water.
+"""Data for Puccetti Capital Research: listed companies in data-centre cooling water.
 
 Reads  data/sector.json  (written by hand: profiles, views, hypotheses)
 Writes data/live.json    prices, financial statements, managers, holders, analysts, news
@@ -13,6 +13,7 @@ import pandas as pd
 import yfinance as yf
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data")
+FX = {"US": "USD", "SW": "CHF", "ST": "SEK", "T": "JPY", "NS": "INR"}  # exchange suffix -> currency; euro exchanges need no rate
 SPX = "^SP500TR"  # total return, so dividends count on both sides
 
 
@@ -41,7 +42,7 @@ def num(v, nd=4):
 
 def history(ticker):
     """(raw closes, closes adjusted for dividends and splits)"""
-    df = yf.Ticker(ticker).history(period="6y", interval="1d", auto_adjust=False).dropna(subset=["Close"])
+    df = yf.Ticker(ticker).history(period="max", interval="1d", auto_adjust=False).dropna(subset=["Close"])
     if df.empty:
         raise RuntimeError("no prices for " + ticker)
     df.index = df.index.tz_localize(None).normalize()
@@ -54,8 +55,19 @@ def since(s, day):
     return num(s.iloc[-1] / past.iloc[-1] - 1, 5) if len(past) else None
 
 
+def monthly_eur(adj, fx):
+    """Month-end value in euros since 2005, dividends reinvested: the simulator buys and sells with this."""
+    s = adj[adj.index >= "2004-12-01"]
+    if fx is not None:
+        rate = fx.reindex(s.index.union(fx.index)).ffill().reindex(s.index)
+        s = (s / rate).dropna()
+    s = s.groupby(s.index.to_period("M")).tail(1)
+    return [[d.strftime("%Y-%m-%d"), float(f"{v:.6g}")] for d, v in s.items()]
+
+
 def thin(s):
-    """Daily for one year, weekly before that."""
+    """Daily for one year, weekly for the four years before."""
+    s = s[s.index > s.index[-1] - pd.Timedelta(days=5 * 366)]
     cut = s.index[-1] - pd.Timedelta(days=370)
     old = s[s.index <= cut]
     old = old.groupby(old.index.to_period("W")).tail(1)
@@ -79,14 +91,15 @@ def statements(tk):
         g = lambda df, *n: line(df, c, *n) if df is not None and c in df.columns else None
         m = lambda v: None if v is None else round(v / 1e6, 1)
         out.append({"y": c.year, "rev": m(rev), "op": m(g(inc, "Operating Income")), "ni": m(g(inc, "Net Income")),
-                    "eps": g(inc, "Diluted EPS"), "fcf": m(g(cf, "Free Cash Flow")), "debt": m(g(bs, "Total Debt")),
+                    "eps": g(inc, "Diluted EPS"), "fcf": m(g(cf, "Free Cash Flow")), "ebitda": m(g(inc, "EBITDA", "Normalized EBITDA")), "capex": m(g(cf, "Capital Expenditure")), "debt": m(g(bs, "Total Debt")),
                     "cash": m(g(bs, "Cash And Cash Equivalents")), "eq": m(g(bs, "Stockholders Equity"))})
     return out
 
 
-def company(c, old, start):
+def company(c, old, start, rates):
     tk, r = yf.Ticker(c["y"]), dict(old)
     raw, adj = history(c["y"])
+    r["e"] = monthly_eur(adj, rates[c["y"].rpartition(".")[2] if "." in c["y"] else "US"])
     last = adj.index[-1]
     r.update(p=num(raw.iloc[-1]), d=last.strftime("%Y-%m-%d"), r1d=num(raw.iloc[-1] / raw.iloc[-2] - 1, 5),
              r1w=since(adj, last - timedelta(days=7)), r1m=since(adj, last - timedelta(days=30)), rytd=since(adj, date(last.year - 1, 12, 31)),
@@ -103,7 +116,8 @@ def company(c, old, start):
     def info():
         i = tk.info or {}
         got = {"cur": i.get("currency"), "mcap": num(i.get("marketCap"), 0), "emp": i.get("fullTimeEmployees"), "pe": num(i.get("trailingPE"), 1),
-               "fpe": num(i.get("forwardPE"), 1), "yld": num(i.get("dividendYield"), 2), "beta": num(i.get("beta"), 2),
+               "fpe": num(i.get("forwardPE"), 1), "yld": num(i.get("dividendYield"), 2), "beta": num(i.get("beta"), 2), "pb": num(i.get("priceToBook"), 1), "eve": num(i.get("enterpriseToEbitda"), 1),
+               "hi": num(i.get("fiftyTwoWeekHigh")), "lo": num(i.get("fiftyTwoWeekLow")),
                "tl": num(i.get("targetLowPrice")), "tm": num(i.get("targetMedianPrice")), "th": num(i.get("targetHighPrice")),
                "na": i.get("numberOfAnalystOpinions"), "rec": i.get("recommendationKey"),
                "people": [[o.get("name"), o.get("title")] for o in (i.get("companyOfficers") or [])[:8] if o.get("name")]}
@@ -152,11 +166,14 @@ def main():
     sec, old, week = load("sector.json", None), load("live.json", {}), load("weekly.json", {"weeks": []})
     if not sec:
         sys.exit("data/sector.json is missing or not valid")
+    rates = {"PA": None, "HE": None}
+    for suffix, cur in FX.items():
+        rates[suffix] = history(f"EUR{cur}=X")[0]
     live, ok = {}, 0
     for c in sec["companies"]:
         prev = old.get("co", {}).get(c["t"], {})
         try:
-            live[c["t"]] = company(c, prev, sec["start"])
+            live[c["t"]] = company(c, prev, sec["start"], rates)
             ok += 1
         except Exception as e:
             print(f"{c['t']}: kept previous data ({str(e)[:160]})", flush=True)
@@ -165,18 +182,27 @@ def main():
         sys.exit("No company could be updated")
     try:
         _, s = history(SPX)
-        spx = {"h": thin(s), "rs": since(s, sec["start"]), "r1w": since(s, s.index[-1] - timedelta(days=7))}
+        spx = {"e": monthly_eur(s, rates["US"]), "rs": since(s, sec["start"]), "r1w": since(s, s.index[-1] - timedelta(days=7))}
     except Exception as e:
         print("S&P 500 failed:", str(e)[:160])
         spx = old.get("spx", {})
 
-    # A basket is only an average of the same six companies: no number if one is missing
+    bench = dict(old.get("bench", {}))
+    for ix in sec["indices"]:
+        try:
+            _, s = history(ix["y"])
+            last = s.index[-1]
+            bench[ix["n"]] = {"d": last.strftime("%Y-%m-%d"), "p": num(s.iloc[-1], 2), "rytd": since(s, date(last.year - 1, 12, 31)), "r1y": since(s, last - timedelta(days=365))}
+        except Exception as e:
+            print(f"{ix['n']}: kept previous data ({str(e)[:120]})", flush=True)
+
+    # A basket is only an average of the same companies: no number if one is missing
     mean = lambda k: num(sum(v[k] for v in live.values()) / len(live), 5) if all(v.get(k) is not None for v in live.values()) else None
     rs = {t: v.get("rs") for t, v in live.items()}
     basket = {"rs": mean("rs"), "r1w": mean("r1w"), "r1y": mean("r1y")}
     checks = [j for j in (judge(h, rs, basket["rs"], spx.get("rs")) for h in sec["hyp"] if h["kind"] != "manual") if j]
     today = date.today()
-    save("live.json", {"updated": today.isoformat(), "co": live, "spx": spx, "basket": basket, "checks": checks})
+    save("live.json", {"updated": today.isoformat(), "co": live, "spx": spx, "basket": basket, "bench": bench, "checks": checks})
 
     # One entry per ISO week, rewritten until the week ends; the first counts from the first full week
     if today.isoformat() > sec["start"]:

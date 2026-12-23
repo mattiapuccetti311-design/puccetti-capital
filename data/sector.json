@@ -1,5 +1,5 @@
 {
- "start": "2026-12-21",
+ "start": "2026-12-23",
  "companies": [
   {
    "t": "ECL",
@@ -123,123 +123,9 @@
      "Financials",
      "https://stockanalysis.com/stocks/ecl/financials/"
     ]
-   ]
-  },
-  {
-   "t": "VIE",
-   "y": "VIE.PA",
-   "tv": "EURONEXT:VIE",
-   "n": "Veolia",
-   "c": "France",
-   "hq": "Aubervilliers, near Paris",
-   "f": "1853",
-   "site": "https://www.veolia.com",
-   "role": "Turns waste water into cooling water",
-   "expo": "Medium",
-   "link": "Veolia is building a system that recycles waste water to cool Amazon data centres in Mississippi. The first site is due in 2027 and should save 83 million gallons of water a year. Data-centre revenue is not reported separately.",
-   "what": "Veolia runs water networks, waste plants and heating networks for cities and industry, and designs water treatment technology. Its Data Center Resource 360 offer combines water reuse, energy and waste services for data-centre operators.",
-   "ceo": "Estelle Brachlianoff",
-   "ceoRole": "Chief Executive Officer",
-   "people": [
-    [
-     "Antoine Frérot",
-     "Chairman of the Board"
-    ]
    ],
-   "hist": [
-    [
-     "1853",
-     "Founded as Compagnie Générale des Eaux to supply water to Lyon"
-    ],
-    [
-     "2003",
-     "The water and waste group takes the name Veolia Environnement"
-    ],
-    [
-     "2022",
-     "Completes the takeover of most of Suez; Estelle Brachlianoff becomes CEO in July"
-    ],
-    [
-     "2026",
-     "Announces the Amazon reclaimed-water project, on 27 April"
-    ]
-   ],
-   "plus": [
-    "The most direct water supplier to a hyperscaler in this group, through reuse",
-    "Net income up every year from 2021 to 2025",
-    "About 21 times earnings with a 4.2% dividend yield"
-   ],
-   "minus": [
-    "Data centres are a small part of €44bn of revenue",
-    "Net margin of only 2.5%: little room for mistakes",
-    "Revenue has been flat since 2023"
-   ],
-   "view": "Positive",
-   "why": "Steady profit growth, a dividend above 4% and a real contract in reuse, at half the multiple of Ecolab. The data-centre part comes as an extra, not as the reason the price holds.",
-   "change": "More negative if the first Amazon site slips beyond 2027 or the group misses its 2026 targets.",
-   "fin": [
-    [
-     2021,
-     28508,
-     null,
-     404.3,
-     0.65,
-     1.0,
-     1418
-    ],
-    [
-     2022,
-     42885,
-     null,
-     716,
-     1.0,
-     1.12,
-     1364
-    ],
-    [
-     2023,
-     45351,
-     null,
-     937,
-     1.28,
-     1.25,
-     1865
-    ],
-    [
-     2024,
-     44692,
-     null,
-     1040,
-     1.4,
-     1.4,
-     2073
-    ],
-    [
-     2025,
-     44396,
-     null,
-     1128,
-     1.54,
-     1.5,
-     2097
-    ]
-   ],
-   "pe": 20.7,
-   "yld": 4.2,
-   "src": [
-    [
-     "Amazon project",
-     "https://www.veolia.com/en/our-media/press-releases/veolia-works-amazon-develop-reclaimed-water-cooling-system-data-centers"
-    ],
-    [
-     "9-month 2026 results",
-     "https://www.veolia.com/sites/g/files/dvc4206/files/document/2026/11/Finance_Veolia_PR_9M_results.pdf"
-    ],
-    [
-     "Financials",
-     "https://stockanalysis.com/quote/epa/VIE/financials/"
-    ]
-   ]
+   "reg": "Americas",
+   "ix": "S&P 500"
   },
   {
    "t": "XYL",
@@ -359,7 +245,9 @@
      "Financials",
      "https://stockanalysis.com/stocks/xyl/financials/"
     ]
-   ]
+   ],
+   "reg": "Americas",
+   "ix": "S&P 500"
   },
   {
    "t": "AWK",
@@ -483,7 +371,9 @@
      "Financials",
      "https://stockanalysis.com/stocks/awk/financials/"
     ]
-   ]
+   ],
+   "reg": "Americas",
+   "ix": "S&P 500"
   },
   {
    "t": "VLTO",
@@ -590,7 +480,489 @@
      "Financials",
      "https://stockanalysis.com/stocks/vlto/financials/"
     ]
-   ]
+   ],
+   "reg": "Americas",
+   "ix": "S&P 500"
+  },
+  {
+   "t": "VRT",
+   "y": "VRT",
+   "tv": "NYSE:VRT",
+   "n": "Vertiv",
+   "c": "United States",
+   "hq": "Westerville, Ohio",
+   "f": "2016",
+   "site": "https://www.vertiv.com",
+   "role": "Builds the cooling and power systems",
+   "expo": "High",
+   "link": "Data centres are the core of the business. Q3 2026 sales rose 61% to $4.3bn and organic orders more than doubled. In 2026 Vertiv also agreed to buy ThermoKey, an Italian maker of heat exchangers, and King Environmental Services, which manages the fluids in liquid-cooled sites.",
+   "what": "Vertiv makes the electrical and thermal equipment inside a data centre: power supplies, chillers and the units that distribute coolant to the servers. It also services them, including cleaning and testing the liquid in the cooling loop.",
+   "ceo": "Giordano Albertazzi",
+   "ceoRole": "Chief Executive Officer",
+   "people": [
+    [
+     "Dave Cote",
+     "Executive Chairman"
+    ],
+    [
+     "Craig Chamberlin",
+     "Chief Financial Officer"
+    ]
+   ],
+   "hist": [
+    [
+     "2016",
+     "Emerson sells its Network Power division, which becomes Vertiv"
+    ],
+    [
+     "2020",
+     "Lists in New York through a merger with a listed vehicle"
+    ],
+    [
+     "2023",
+     "Giordano Albertazzi becomes CEO in January"
+    ],
+    [
+     "2026",
+     "Backlog of $15bn at the start of the year; guidance raised to $14.65bn of sales in October"
+    ]
+   ],
+   "src": [
+    [
+     "Q3 2026 results",
+     "https://www.sec.gov/Archives/edgar/data/0001674101/000162828026067707/q32026exhibit991vrt10282026.htm"
+    ],
+    [
+     "ThermoKey deal",
+     "https://www.sec.gov/Archives/edgar/data/1674101/000119312526120863/d94872dex991.htm"
+    ],
+    [
+     "Fluid services deal",
+     "https://www.sec.gov/Archives/edgar/data/0001674101/000162828026063311/exhibit991vrt-q320269242026.htm"
+    ]
+   ],
+   "reg": "Americas",
+   "ix": "S&P 500",
+   "fin": [],
+   "plus": [],
+   "minus": [],
+   "view": "Neutral",
+   "why": "",
+   "change": ""
+  },
+  {
+   "t": "WTS",
+   "y": "WTS",
+   "tv": "NYSE:WTS",
+   "n": "Watts Water",
+   "c": "United States",
+   "hq": "North Andover, Massachusetts",
+   "f": "1874",
+   "site": "https://www.watts.com",
+   "role": "Valves and flow control for the loop",
+   "expo": "Medium",
+   "link": "Data centres reached a high single-digit share of sales in Q3 2026, the top of the range the company had given. Sales in Asia-Pacific, the Middle East and Africa grew 30% organically, driven by large data-centre projects in China.",
+   "what": "Watts makes valves, backflow preventers, drains and heating products for buildings. In a data centre its valves control and protect the water that feeds the cooling system.",
+   "ceo": "Robert Pagano Jr.",
+   "ceoRole": "Chief Executive Officer",
+   "hist": [
+    [
+     "1874",
+     "Founded by Joseph Watts as a machine shop for steam and water valves"
+    ],
+    [
+     "1986",
+     "Lists on the stock market"
+    ],
+    [
+     "2014",
+     "Robert Pagano becomes CEO"
+    ],
+    [
+     "2026",
+     "Record third quarter; full-year sales now expected to grow 17% to 18%"
+    ]
+   ],
+   "src": [
+    [
+     "Q3 2026 results",
+     "https://www.nasdaq.com/press-release/watts-water-technologies-reports-record-third-quarter-2026-results-2026-11-04"
+    ],
+    [
+     "Q3 2026 call",
+     "https://www.fool.com/earnings/call-transcripts/2026/11/05/watts-water-wts-q3-2026-earnings-call-transcript/"
+    ]
+   ],
+   "reg": "Americas",
+   "ix": "US mid caps",
+   "people": [],
+   "fin": [],
+   "plus": [],
+   "minus": [],
+   "view": "Neutral",
+   "why": "",
+   "change": ""
+  },
+  {
+   "t": "WTRG",
+   "y": "WTRG",
+   "tv": "NYSE:WTRG",
+   "n": "Essential Utilities",
+   "c": "United States",
+   "hq": "Bryn Mawr, Pennsylvania",
+   "f": "1886",
+   "site": "https://www.essential.co",
+   "role": "Builds a water plant for a data centre",
+   "expo": "Medium",
+   "link": "Its subsidiary Aqua plans to build and run a treatment plant of 18 million gallons a day for a data centre and its power station in Greene County, Pennsylvania. Essential is investing $26m. The site is due in the first quarter of 2029.",
+   "what": "A regulated utility that supplies water through Aqua and natural gas through Peoples. Public commissions set its prices. It has agreed to merge with American Water.",
+   "ceo": "Christopher Franklin",
+   "ceoRole": "Chairman and CEO",
+   "hist": [
+    [
+     "1886",
+     "Founded as the Springfield Water Company, near Philadelphia"
+    ],
+    [
+     "2020",
+     "Buys Peoples, a gas utility, and changes its name from Aqua America"
+    ],
+    [
+     "2025",
+     "Announces the Greene County project in August and the merger with American Water in October"
+    ],
+    [
+     "2026",
+     "New Jersey becomes the latest state to approve the merger, in December"
+    ]
+   ],
+   "src": [
+    [
+     "Greene County project",
+     "https://www.essential.co/news-releases/news-release-details/essential-utilities-invest-26-million-major-data-center-0"
+    ],
+    [
+     "Merger approval",
+     "https://roi-nj.com/2026/12/22/industry/energy-utilities/proposed-merger-of-american-water-and-essential-utilities-gets-ok-from-new-jersey-board-of-public-utilities"
+    ]
+   ],
+   "reg": "Americas",
+   "ix": "US mid caps",
+   "people": [],
+   "fin": [],
+   "plus": [],
+   "minus": [],
+   "view": "Neutral",
+   "why": "",
+   "change": ""
+  },
+  {
+   "t": "VIE",
+   "y": "VIE.PA",
+   "tv": "EURONEXT:VIE",
+   "n": "Veolia",
+   "c": "France",
+   "hq": "Aubervilliers, near Paris",
+   "f": "1853",
+   "site": "https://www.veolia.com",
+   "role": "Turns waste water into cooling water",
+   "expo": "Medium",
+   "link": "Veolia is building a system that recycles waste water to cool Amazon data centres in Mississippi. The first site is due in 2027 and should save 83 million gallons of water a year. Data-centre revenue is not reported separately.",
+   "what": "Veolia runs water networks, waste plants and heating networks for cities and industry, and designs water treatment technology. Its Data Center Resource 360 offer combines water reuse, energy and waste services for data-centre operators.",
+   "ceo": "Estelle Brachlianoff",
+   "ceoRole": "Chief Executive Officer",
+   "people": [
+    [
+     "Antoine Frérot",
+     "Chairman of the Board"
+    ]
+   ],
+   "hist": [
+    [
+     "1853",
+     "Founded as Compagnie Générale des Eaux to supply water to Lyon"
+    ],
+    [
+     "2003",
+     "The water and waste group takes the name Veolia Environnement"
+    ],
+    [
+     "2022",
+     "Completes the takeover of most of Suez; Estelle Brachlianoff becomes CEO in July"
+    ],
+    [
+     "2026",
+     "Announces the Amazon reclaimed-water project, on 27 April"
+    ]
+   ],
+   "plus": [
+    "The most direct water supplier to a hyperscaler in this group, through reuse",
+    "Net income up every year from 2021 to 2025",
+    "About 21 times earnings with a 4.2% dividend yield"
+   ],
+   "minus": [
+    "Data centres are a small part of €44bn of revenue",
+    "Net margin of only 2.5%: little room for mistakes",
+    "Revenue has been flat since 2023"
+   ],
+   "view": "Positive",
+   "why": "Steady profit growth, a dividend above 4% and a real contract in reuse, at half the multiple of Ecolab. The data-centre part comes as an extra, not as the reason the price holds.",
+   "change": "More negative if the first Amazon site slips beyond 2027 or the group misses its 2026 targets.",
+   "fin": [
+    [
+     2021,
+     28508,
+     null,
+     404.3,
+     0.65,
+     1.0,
+     1418
+    ],
+    [
+     2022,
+     42885,
+     null,
+     716,
+     1.0,
+     1.12,
+     1364
+    ],
+    [
+     2023,
+     45351,
+     null,
+     937,
+     1.28,
+     1.25,
+     1865
+    ],
+    [
+     2024,
+     44692,
+     null,
+     1040,
+     1.4,
+     1.4,
+     2073
+    ],
+    [
+     2025,
+     44396,
+     null,
+     1128,
+     1.54,
+     1.5,
+     2097
+    ]
+   ],
+   "pe": 20.7,
+   "yld": 4.2,
+   "src": [
+    [
+     "Amazon project",
+     "https://www.veolia.com/en/our-media/press-releases/veolia-works-amazon-develop-reclaimed-water-cooling-system-data-centers"
+    ],
+    [
+     "9-month 2026 results",
+     "https://www.veolia.com/sites/g/files/dvc4206/files/document/2026/11/Finance_Veolia_PR_9M_results.pdf"
+    ],
+    [
+     "Financials",
+     "https://stockanalysis.com/quote/epa/VIE/financials/"
+    ]
+   ],
+   "reg": "Europe",
+   "ix": "CAC 40"
+  },
+  {
+   "t": "ALFA",
+   "y": "ALFA.ST",
+   "tv": "OMXSTO:ALFA",
+   "n": "Alfa Laval",
+   "c": "Sweden",
+   "hq": "Lund",
+   "f": "1883",
+   "site": "https://www.alfalaval.com",
+   "role": "Heat exchangers between water and servers",
+   "expo": "Medium",
+   "link": "Data-centre orders were about SEK 2bn in Q3 2026, and the CEO puts the yearly pace close to SEK 7bn to 8bn. That compares with SEK 23.2bn of total orders in the quarter, a record.",
+   "what": "Alfa Laval makes heat exchangers, separators and pumps for energy, food and shipping. In a data centre its plate heat exchangers pass the heat of the servers to the cooling water without mixing the two circuits.",
+   "ceo": "Tom Erixon",
+   "ceoRole": "President and CEO",
+   "people": [
+    [
+     "Fredrik Ekström",
+     "Chief Financial Officer"
+    ]
+   ],
+   "hist": [
+    [
+     "1883",
+     "Founded by Gustaf de Laval and Oscar Lamm to make milk separators"
+    ],
+    [
+     "2002",
+     "Returns to the Stockholm stock exchange"
+    ],
+    [
+     "2014",
+     "Buys Frank Mohn, a maker of marine pumps"
+    ],
+    [
+     "2016",
+     "Tom Erixon becomes CEO"
+    ],
+    [
+     "2026",
+     "Record orders in Q3; investment plan raised to about SEK 4bn a year"
+    ]
+   ],
+   "src": [
+    [
+     "Q3 2026 report",
+     "https://www.alfalaval.dk/globalassets/documents/investors/english/quarterly-publications/2026/2026-q3-quarterly-report.pdf"
+    ],
+    [
+     "Q3 2026 call highlights",
+     "https://finance.yahoo.com/markets/stocks/articles/alfa-laval-ab-alfvf-q3-010713205.html"
+    ]
+   ],
+   "reg": "Europe",
+   "ix": "OMX Stockholm 30",
+   "fin": [],
+   "plus": [],
+   "minus": [],
+   "view": "Neutral",
+   "why": "",
+   "change": ""
+  },
+  {
+   "t": "GF",
+   "y": "GF.SW",
+   "tv": "SIX:GF",
+   "n": "Georg Fischer",
+   "c": "Switzerland",
+   "hq": "Schaffhausen",
+   "f": "1802",
+   "site": "https://www.georgfischer.com",
+   "role": "Pipes that carry the coolant",
+   "expo": "Low",
+   "link": "Data-centre orders doubled in the first half of 2026, but sales were only about CHF 20m out of CHF 1.6bn. GF offers plastic pipes for liquid cooling that goes directly to the chip.",
+   "what": "GF makes piping systems, valves and connections for water, gas, buildings and industry. After selling its casting and machining divisions it focuses only on moving fluids.",
+   "ceo": "Andreas Müller",
+   "ceoRole": "Chief Executive Officer",
+   "people": [
+    [
+     "Mads Joergensen",
+     "Chief Financial Officer"
+    ],
+    [
+     "Yves Serra",
+     "Chairman of the Board"
+    ]
+   ],
+   "hist": [
+    [
+     "1802",
+     "Founded by Johann Conrad Fischer near Schaffhausen"
+    ],
+    [
+     "2019",
+     "Andreas Müller becomes CEO"
+    ],
+    [
+     "2023",
+     "Buys Uponor, a Finnish maker of building pipes"
+    ],
+    [
+     "2026",
+     "First results as a company focused only on flow solutions"
+    ]
+   ],
+   "src": [
+    [
+     "Mid-year 2026 report",
+     "https://www.georgfischer.com/content/dam/commonassets/corp/documents/reports/mid-year-reports/mid-year-report-2026/en/ad-hoc-announcement-en-mid-year-report-2026.pdf"
+    ],
+    [
+     "Liquid-cooling orders",
+     "https://www.datacenterdynamics.com/en/news/piping-specialist-georg-fischer-sees-liquid-cooling-orders-double-in-first-half-of-2026/"
+    ],
+    [
+     "Data-centre sales",
+     "https://earningsapi.io/transcripts/georg-fischer-ag_gf_earnings_call_transcript_2026-07-17"
+    ]
+   ],
+   "reg": "Europe",
+   "ix": "Switzerland, mid caps",
+   "fin": [],
+   "plus": [],
+   "minus": [],
+   "view": "Neutral",
+   "why": "",
+   "change": ""
+  },
+  {
+   "t": "KEMIRA",
+   "y": "KEMIRA.HE",
+   "tv": "OMXHEX:KEMIRA",
+   "n": "Kemira",
+   "c": "Finland",
+   "hq": "Helsinki",
+   "f": "1920",
+   "site": "https://www.kemira.com",
+   "role": "Chemicals for cooling towers",
+   "expo": "Low",
+   "link": "Kemira entered cooling-tower treatment by buying Water Engineering in the United States in October 2025. It does not report any data-centre figure, so we treat the link as indirect.",
+   "what": "Kemira sells chemicals that clean drinking water, waste water and industrial water, and chemicals for paper and packaging. It is adding treatment services for boilers and cooling towers.",
+   "ceo": "Antti Salminen",
+   "ceoRole": "President and CEO",
+   "people": [
+    [
+     "Tuomas Mäkipeska",
+     "Chief Financial Officer"
+    ]
+   ],
+   "hist": [
+    [
+     "1920",
+     "Founded by the Finnish state to make fertilisers and chemicals"
+    ],
+    [
+     "1994",
+     "Lists on the Helsinki stock exchange"
+    ],
+    [
+     "2024",
+     "Antti Salminen becomes CEO in February"
+    ],
+    [
+     "2025",
+     "Buys Water Engineering, a US treatment service, in October"
+    ],
+    [
+     "2026",
+     "Three more water-treatment acquisitions between July and October"
+    ]
+   ],
+   "src": [
+    [
+     "Q3 2026 presentation",
+     "https://www.kemira.com/app/uploads/2026/10/kemira-oyj-q3-2026-result-presentation.pdf"
+    ],
+    [
+     "Water Engineering deal",
+     "https://www.kemira.com/news-and-stories/newsroom/releases/kemira-oyjs-january-september-2025-interim-report-good-profitability-maintained-in-a-weakened-market-environment/"
+    ]
+   ],
+   "reg": "Europe",
+   "ix": "Nasdaq Helsinki",
+   "fin": [],
+   "plus": [],
+   "minus": [],
+   "view": "Neutral",
+   "why": "",
+   "change": ""
   },
   {
    "t": "6370",
@@ -706,7 +1078,174 @@
      "Financials",
      "https://stockanalysis.com/quote/tyo/6370/financials/"
     ]
-   ]
+   ],
+   "reg": "Asia",
+   "ix": "Tokyo, outside the Nikkei"
+  },
+  {
+   "t": "6361",
+   "y": "6361.T",
+   "tv": "TSE:6361",
+   "n": "Ebara",
+   "c": "Japan",
+   "hq": "Tokyo",
+   "f": "1912",
+   "site": "https://www.ebara.com",
+   "role": "Pumps, chillers and cooling towers",
+   "expo": "Medium",
+   "link": "Ebara sells cooling pumps to data centres in North America and has won large projects in Japan. Management says data centres are not yet a significant double-digit share of revenue, but calls them a structural growth market.",
+   "what": "Ebara makes pumps, compressors, chillers and cooling towers, and vacuum pumps for chip factories. It says it is number one in Japan in standard pumps and in cooling towers.",
+   "ceo": "Shugo Hosoda",
+   "ceoRole": "President, CEO and COO",
+   "people": [
+    [
+     "Masao Asami",
+     "Chairman"
+    ]
+   ],
+   "hist": [
+    [
+     "1912",
+     "Founded in Tokyo to make pumps designed by Professor Inokuchi"
+    ],
+    [
+     "2025",
+     "Shugo Hosoda becomes president in March"
+    ],
+    [
+     "2026",
+     "New three-year plan targets data centres; yearly revenue expected above ¥1tn for the first time"
+    ]
+   ],
+   "src": [
+    [
+     "Q3 2026 questions and answers",
+     "https://www.ebara.com/content/dam/ebara/grand-masters/entities/en/pdf/ir/library/earnings/briefings-documents/2026/162_q3_QA_en.pdf"
+    ],
+    [
+     "Medium-term plan",
+     "https://www.ebara.com/content/dam/ebara/grand-masters/entities/en/pdf/ir/business/vision/e-plan2028_scripts_en.pdf.coredownload.pdf"
+    ],
+    [
+     "Integrated report 2026",
+     "https://www.ebara.com/content/dam/ebara/grand-masters/entities/en/ir/library/annual-report/2026/EBARA_INT26_all_en_wide.pdf"
+    ]
+   ],
+   "reg": "Asia",
+   "ix": "Nikkei 225",
+   "fin": [],
+   "plus": [],
+   "minus": [],
+   "view": "Neutral",
+   "why": "",
+   "change": ""
+  },
+  {
+   "t": "6368",
+   "y": "6368.T",
+   "tv": "TSE:6368",
+   "n": "Organo",
+   "c": "Japan",
+   "hq": "Tokyo",
+   "f": "1946",
+   "site": "https://www.organo.co.jp",
+   "role": "Ultrapure water for the chips themselves",
+   "expo": "Low",
+   "link": "Organo works one step before the data centre: its ultrapure water plants serve the factories that make AI chips, above all in Taiwan. We found no figure on sales to data centres.",
+   "what": "Organo designs, builds and maintains plants that produce ultrapure water for semiconductor factories, and sells treatment chemicals and filters.",
+   "ceo": "",
+   "ceoRole": "President",
+   "hist": [
+    [
+     "1946",
+     "Founded in Japan as a water treatment company"
+    ],
+    [
+     "2026",
+     "Operating margin reaches 21.2% in the year to March"
+    ]
+   ],
+   "src": [
+    [
+     "Company analysis, August 2026",
+     "https://omega-inv.com/2026/08/10/6368pd/"
+    ],
+    [
+     "Company profile",
+     "https://www.gurufocus.com/stock/TSE:6368/summary"
+    ]
+   ],
+   "reg": "Asia",
+   "ix": "Tokyo, outside the Nikkei",
+   "people": [],
+   "fin": [],
+   "plus": [],
+   "minus": [],
+   "view": "Neutral",
+   "why": "",
+   "change": ""
+  },
+  {
+   "t": "THERMAX",
+   "y": "THERMAX.NS",
+   "tv": "NSE:THERMAX",
+   "n": "Thermax",
+   "c": "India",
+   "hq": "Pune",
+   "f": "1966",
+   "site": "https://www.thermaxglobal.com",
+   "role": "Cooling machines and water treatment",
+   "expo": "Medium",
+   "link": "Thermax won its first US data-centre cooling order, worth over $20m, and booked two more in India in the second half of 2026. The CEO expects data centres to be one of its largest segments in two to three years. US permits are running late.",
+   "what": "Thermax makes boilers, industrial cooling machines, chemicals and water treatment plants. Some of its chillers run on waste heat instead of electricity, which suits data centres with their own power station.",
+   "ceo": "Ashish Bhandari",
+   "ceoRole": "Managing Director and CEO",
+   "people": [
+    [
+     "Rajendran Arunachalam",
+     "Group Chief Financial Officer"
+    ]
+   ],
+   "hist": [
+    [
+     "1966",
+     "Starts as a family company making boilers"
+    ],
+    [
+     "1995",
+     "Lists on the Indian stock exchanges"
+    ],
+    [
+     "2020",
+     "Ashish Bhandari becomes CEO"
+    ],
+    [
+     "2026",
+     "Shares fall about 19% after Q2 results in November"
+    ]
+   ],
+   "src": [
+    [
+     "Data-centre outlook",
+     "https://trendlyne.com/author/24/trendlyne-analysis/"
+    ],
+    [
+     "Indian orders",
+     "https://sahyadristartups.com/spotlight/india-is-heating-up-for-thermax-but-us-approvals-are-cooling-its-data-centre-ambitions/"
+    ],
+    [
+     "Q2 results and share price",
+     "https://tradebrains.in/indian-markets/data-centre-cooling-stock-crashes-19-despite-reporting-420-qoq-profit-growth-in-q2-12788800"
+    ]
+   ],
+   "reg": "Asia",
+   "ix": "India, NSE",
+   "fin": [],
+   "plus": [],
+   "minus": [],
+   "view": "Neutral",
+   "why": "",
+   "change": ""
   }
  ],
  "hyp": [
@@ -755,5 +1294,61 @@
    "note": "Checked by hand in each quarterly report."
   }
  ],
- "notes": {}
+ "notes": {},
+ "indices": [
+  {
+   "n": "S&P 500",
+   "reg": "Americas",
+   "y": "^GSPC",
+   "b": "S&P 500"
+  },
+  {
+   "n": "US mid caps",
+   "reg": "Americas",
+   "y": "^MID",
+   "b": "S&P MidCap 400"
+  },
+  {
+   "n": "CAC 40",
+   "reg": "Europe",
+   "y": "^FCHI",
+   "b": "CAC 40"
+  },
+  {
+   "n": "OMX Stockholm 30",
+   "reg": "Europe",
+   "y": "^OMX",
+   "b": "OMX Stockholm 30"
+  },
+  {
+   "n": "Switzerland, mid caps",
+   "reg": "Europe",
+   "y": "^SSMI",
+   "b": "SMI"
+  },
+  {
+   "n": "Nasdaq Helsinki",
+   "reg": "Europe",
+   "y": "^OMXH25",
+   "b": "OMX Helsinki 25"
+  },
+  {
+   "n": "Nikkei 225",
+   "reg": "Asia",
+   "y": "^N225",
+   "b": "Nikkei 225"
+  },
+  {
+   "n": "Tokyo, outside the Nikkei",
+   "reg": "Asia",
+   "y": "1306.T",
+   "b": "TOPIX fund"
+  },
+  {
+   "n": "India, NSE",
+   "reg": "Asia",
+   "y": "^NSEI",
+   "b": "Nifty 50"
+  }
+ ]
 }
