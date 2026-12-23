@@ -155,7 +155,8 @@ function plot(svg,{a,b,t=[],ink="#51687a",grid="#dbe6ec",ca="#0060d0",cb="#8296a
 function hero(){const y=+L.updated.slice(0,4)-4,g=grow(CO(),y,100),b=bench(y,100),x=g.line.at(-1)[1],z=b.at(-1)[1];
   $("#heroT").textContent=`€100 invested at the start of ${y}: €${fx(x,0)} in our companies, €${fx(z,0)} in the S&P 500`;
   plot($("#heroC"),{a:g.line,b,ink:"#b4cbd9",grid:"#1f4c69",ca:"#6fd0f0",cb:"#a9bcc8"});$("#heroC").setAttribute("aria-label",$("#heroT").textContent);
-  $("#heroN").textContent=`Blue: ${g.in_.length} of our companies, in equal parts. Grey: S&P 500. In euros, dividends reinvested. We chose the companies today, so the past looks better than it would have been in real life.`}
+  const top=g.in_.reduce((p,c)=>g.last[c.t]>g.last[p.t]?c:p),wo=(x-g.last[top.t])*g.in_.length/(g.in_.length-1),ex=` Without ${top.n}, the best of the group, our result would be €${fx(wo,0)}.`;
+  $("#heroN").textContent=`Blue: ${g.in_.length} of our companies, in equal parts. Grey: S&P 500. In euros, dividends reinvested.${ex} We chose the companies today, so the past looks better than it would have been in real life.`}
 function sim(first){const pick=$("#sCo"),yr=$("#sYr");
   if(!pick.options.length){pick.innerHTML=`<option value="">All companies, equal parts</option>`+["Americas","Europe","Asia"].map(r=>`<optgroup label="${r}">${CO().filter(c=>c.reg===r).map(c=>`<option value="${esc(c.t)}">${esc(c.n)}</option>`).join("")}</optgroup>`).join("");pick.onchange=yr.onchange=$("#sAm").oninput=()=>sim()}
   const cs=pick.value?CO().filter(c=>c.t===pick.value):CO(),now=+L.updated.slice(0,4),ys=[];for(let y=now;y>=2005;y--)if(cs.some(c=>at(lv(c.t).e||[],(y-1)+"-12")))ys.push(y);
@@ -166,7 +167,7 @@ function sim(first){const pick=$("#sCo"),yr=$("#sYr");
   $("#simR").innerHTML=`${eur(amt)} at the start of ${y} would be <span class="${cls(v-amt)}">${eur(v)}</span> today.`;
   plot($("#simC"),{a:g.line,b,t});$("#simC").setAttribute("aria-label",$("#simR").textContent);
   $("#simF").innerHTML=[["Gain or loss",(v<amt?"−":"+")+eur(Math.abs(v-amt)),v-amt],["Total return",pct(v/amt-1),v-amt],["Average per year",yrs>=1?pct((v/amt)**(1/yrs)-1):"–",v-amt],["Same amount in the S&P 500",eur(z)],...(t.length?[["Median target, in 12 months",eur(t[1].v),t[1].v-v],["Highest target",eur(t[0].v),t[0].v-v],["Lowest target",eur(t[2].v),t[2].v-v]]:[])].map(f=>`<div><dt>${f[0]}</dt><dd class="n ${has(f[2])?cls(f[2]):""}">${f[1]}</dd></div>`).join("");
-  $("#simN").textContent=pick.value?"":`In ${y}, ${g.in_.length} of our ${CO().length} companies were already listed. The amount is split equally among them and never rebalanced.`}
+  $("#simN").textContent=pick.value?"":`In ${y}, ${g.in_.length} of our ${CO().length} companies were already listed. The amount is split equally among them and never rebalanced. ${(m=>`The best was ${m.n}, which alone is worth ${eur(g.last[m.t])} of the total today.`)(g.in_.reduce((p,c)=>g.last[c.t]>g.last[p.t]?c:p))}`}
 const redraw=()=>{if(cur)draw(cur);else if(!$("[data-v=home]").hidden)hero();else if(!$("[data-v=simulator]").hidden)sim()};
 
 function home(){
