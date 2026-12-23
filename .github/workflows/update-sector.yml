@@ -1,41 +1,38 @@
-name: Update market data
+name: Update sector data
 
 on:
   schedule:
-    - cron: "47 16 * * 1-5"   # weekdays, after the European close (16:47 UTC)
-    - cron: "37 22 * * 1-5"   # weekdays, after the US close (22:37 UTC)
+    - cron: "47 16 * * 1-5"   # after the European close
+    - cron: "37 22 * * 1-5"   # after the US close
   workflow_dispatch:
   push:
     branches: [main]
-    paths:
-      - tools/update_markets.py
-      - .github/workflows/update-markets.yml
+    paths: [tools/update_sector.py, data/sector.json, .github/workflows/update-sector.yml]
 
 permissions:
   contents: write
 
 concurrency:
-  group: update-markets
+  group: update-sector
   cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install yfinance pandas lxml requests
-      - name: Fetch indices, constituents, prices and analyst targets
-        run: python tools/update_markets.py
+      - run: pip install yfinance pandas lxml
+      - run: python tools/update_sector.py
       - name: Commit the new data
         run: |
           git config user.name "puccetti-capital-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/markets
+          git add data/live.json data/weekly.json
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
-          git commit -m "Market data $(date -u +%F)"
+          git commit -m "Sector data $(date -u +%F)"
           git pull --rebase origin main
           git push

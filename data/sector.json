@@ -1,0 +1,759 @@
+{
+ "start": "2026-12-21",
+ "companies": [
+  {
+   "t": "ECL",
+   "y": "ECL",
+   "tv": "NYSE:ECL",
+   "n": "Ecolab",
+   "c": "United States",
+   "hq": "St. Paul, Minnesota",
+   "f": "1923",
+   "site": "https://www.ecolab.com",
+   "role": "Treats the water and cools the chips",
+   "expo": "High",
+   "link": "Global High-Tech, the unit for data centres and chip plants, grew 63% organically in Q3 2026. Ecolab bought the liquid-cooling maker CoolIT in July 2026 for about $4.75bn and targets $4bn of Global High-Tech sales by 2030.",
+   "what": "Ecolab sells water treatment chemistry, hygiene products, equipment and monitoring to industry, hotels, restaurants and hospitals. In a data centre it treats the water in the cooling towers and, with CoolIT, also supplies the units and cold plates that carry liquid to the processor.",
+   "ceo": "Christophe Beck",
+   "ceoRole": "Chairman and CEO",
+   "people": [
+    [
+     "Scott Kirkland",
+     "Chief Financial Officer"
+    ]
+   ],
+   "hist": [
+    [
+     "1923",
+     "Founded in St. Paul as Economics Laboratory"
+    ],
+    [
+     "2011",
+     "Merges with Nalco, the industrial water treatment specialist"
+    ],
+    [
+     "2020",
+     "Separates its oilfield business, ChampionX"
+    ],
+    [
+     "2021",
+     "Christophe Beck becomes CEO"
+    ],
+    [
+     "2026",
+     "Closes the purchase of CoolIT Systems, on 2 July"
+    ]
+   ],
+   "plus": [
+    "The clearest data-centre growth of the six, and the company reports it as a separate line",
+    "Operating margin up from 13.0% in 2022 to 18.4% in 2025",
+    "Service and chemistry are bought again every year, not once per building"
+   ],
+   "minus": [
+    "About 41 times earnings: good news is already in the price",
+    "CoolIT cost 29 times expected EBITDA, so growth has to last",
+    "Rivals in liquid cooling are large and well funded"
+   ],
+   "view": "Neutral",
+   "why": "The best business in the sector for this theme, at the highest price. We would rather wait for a lower multiple than pay for several years of perfect growth.",
+   "change": "More positive if Global High-Tech keeps growing above 40% while the share price stays flat. More negative if CoolIT orders slow.",
+   "fin": [
+    [
+     2021,
+     12733,
+     1866,
+     1130,
+     3.91,
+     1.95,
+     1419
+    ],
+    [
+     2022,
+     14188,
+     1848,
+     1092,
+     3.81,
+     2.06,
+     1076
+    ],
+    [
+     2023,
+     15320,
+     2186,
+     1372,
+     4.79,
+     2.16,
+     1637
+    ],
+    [
+     2024,
+     15741,
+     2670,
+     2112,
+     7.37,
+     2.36,
+     1819
+    ],
+    [
+     2025,
+     16081,
+     2952,
+     2076,
+     7.28,
+     2.68,
+     1904
+    ]
+   ],
+   "pe": 41.1,
+   "yld": 1.1,
+   "src": [
+    [
+     "Q3 2026 call",
+     "https://www.fool.com/earnings/call-transcripts/2026/10/27/ecolab-ecl-q3-2026-earnings-call-transcript/"
+    ],
+    [
+     "CoolIT closing",
+     "https://investor.ecolab.com/news/news-details/2026/Ecolab-Closes-CoolIT-Acquisition-and-Expands-AI-Cooling-Platform-as-Global-High-Tech-Business-Targets-4-Billion-by-2030/default.aspx"
+    ],
+    [
+     "Price paid for CoolIT",
+     "https://marketwise.com/investing/ai-data-center-cooling-stocks-ecolab-coolit/"
+    ],
+    [
+     "Financials",
+     "https://stockanalysis.com/stocks/ecl/financials/"
+    ]
+   ]
+  },
+  {
+   "t": "VIE",
+   "y": "VIE.PA",
+   "tv": "EURONEXT:VIE",
+   "n": "Veolia",
+   "c": "France",
+   "hq": "Aubervilliers, near Paris",
+   "f": "1853",
+   "site": "https://www.veolia.com",
+   "role": "Turns waste water into cooling water",
+   "expo": "Medium",
+   "link": "Veolia is building a system that recycles waste water to cool Amazon data centres in Mississippi. The first site is due in 2027 and should save 83 million gallons of water a year. Data-centre revenue is not reported separately.",
+   "what": "Veolia runs water networks, waste plants and heating networks for cities and industry, and designs water treatment technology. Its Data Center Resource 360 offer combines water reuse, energy and waste services for data-centre operators.",
+   "ceo": "Estelle Brachlianoff",
+   "ceoRole": "Chief Executive Officer",
+   "people": [
+    [
+     "Antoine Frérot",
+     "Chairman of the Board"
+    ]
+   ],
+   "hist": [
+    [
+     "1853",
+     "Founded as Compagnie Générale des Eaux to supply water to Lyon"
+    ],
+    [
+     "2003",
+     "The water and waste group takes the name Veolia Environnement"
+    ],
+    [
+     "2022",
+     "Completes the takeover of most of Suez; Estelle Brachlianoff becomes CEO in July"
+    ],
+    [
+     "2026",
+     "Announces the Amazon reclaimed-water project, on 27 April"
+    ]
+   ],
+   "plus": [
+    "The most direct water supplier to a hyperscaler in this group, through reuse",
+    "Net income up every year from 2021 to 2025",
+    "About 21 times earnings with a 4.2% dividend yield"
+   ],
+   "minus": [
+    "Data centres are a small part of €44bn of revenue",
+    "Net margin of only 2.5%: little room for mistakes",
+    "Revenue has been flat since 2023"
+   ],
+   "view": "Positive",
+   "why": "Steady profit growth, a dividend above 4% and a real contract in reuse, at half the multiple of Ecolab. The data-centre part comes as an extra, not as the reason the price holds.",
+   "change": "More negative if the first Amazon site slips beyond 2027 or the group misses its 2026 targets.",
+   "fin": [
+    [
+     2021,
+     28508,
+     null,
+     404.3,
+     0.65,
+     1.0,
+     1418
+    ],
+    [
+     2022,
+     42885,
+     null,
+     716,
+     1.0,
+     1.12,
+     1364
+    ],
+    [
+     2023,
+     45351,
+     null,
+     937,
+     1.28,
+     1.25,
+     1865
+    ],
+    [
+     2024,
+     44692,
+     null,
+     1040,
+     1.4,
+     1.4,
+     2073
+    ],
+    [
+     2025,
+     44396,
+     null,
+     1128,
+     1.54,
+     1.5,
+     2097
+    ]
+   ],
+   "pe": 20.7,
+   "yld": 4.2,
+   "src": [
+    [
+     "Amazon project",
+     "https://www.veolia.com/en/our-media/press-releases/veolia-works-amazon-develop-reclaimed-water-cooling-system-data-centers"
+    ],
+    [
+     "9-month 2026 results",
+     "https://www.veolia.com/sites/g/files/dvc4206/files/document/2026/11/Finance_Veolia_PR_9M_results.pdf"
+    ],
+    [
+     "Financials",
+     "https://stockanalysis.com/quote/epa/VIE/financials/"
+    ]
+   ]
+  },
+  {
+   "t": "XYL",
+   "y": "XYL",
+   "tv": "NYSE:XYL",
+   "n": "Xylem",
+   "c": "United States",
+   "hq": "Washington, DC",
+   "f": "2011",
+   "site": "https://www.xylem.com",
+   "role": "Pumps and measures the water",
+   "expo": "Medium",
+   "link": "Data-centre orders in Applied Water rose more than 200% in Q3 2026. Management expects data centres to reach about 2% of group revenue, on a run-rate basis, by the end of the year.",
+   "what": "Xylem makes pumps, treatment systems, smart meters and leak-detection tools for water utilities, factories and buildings. In data centres its pumps move water through the cooling loop and its treatment systems prepare it.",
+   "ceo": "Matthew Pine",
+   "ceoRole": "President and CEO",
+   "people": [
+    [
+     "Andrea van der Berg",
+     "Chief Financial Officer, since September 2026"
+    ]
+   ],
+   "hist": [
+    [
+     "2011",
+     "Spun off from the ITT conglomerate"
+    ],
+    [
+     "2016",
+     "Buys Sensus, a maker of smart meters"
+    ],
+    [
+     "2023",
+     "Buys Evoqua, a water treatment specialist"
+    ],
+    [
+     "2024",
+     "Matthew Pine becomes CEO"
+    ],
+    [
+     "2026",
+     "Cuts its full-year guidance in October and announces a move to three segments"
+    ]
+   ],
+   "plus": [
+    "Backlog of $5.5bn, up 13% in a year",
+    "Operating margin up from 9.8% in 2023 to 14.6% in 2025",
+    "The share price fell about 28% in 2026 while earnings per share grew"
+   ],
+   "minus": [
+    "2026 guidance cut: revenue of about $8.95bn, EPS of $5.40 to $5.45",
+    "Projects are moving into 2027 and 2028",
+    "Data centres are still only about 2% of sales"
+   ],
+   "view": "Positive",
+   "why": "The market is punishing late orders, not lost orders. At about 21 times earnings we are paid to wait for the backlog to become revenue. It is also our riskiest positive view.",
+   "change": "More negative if the backlog shrinks or guidance is cut again in February.",
+   "fin": [
+    [
+     2021,
+     5195,
+     578,
+     427,
+     2.35,
+     1.12,
+     330
+    ],
+    [
+     2022,
+     5522,
+     651,
+     355,
+     1.96,
+     1.2,
+     388
+    ],
+    [
+     2023,
+     7364,
+     725,
+     609,
+     2.79,
+     1.32,
+     566
+    ],
+    [
+     2024,
+     8562,
+     1067,
+     890,
+     3.65,
+     1.44,
+     942
+    ],
+    [
+     2025,
+     9035,
+     1319,
+     957,
+     3.92,
+     1.6,
+     873
+    ]
+   ],
+   "pe": 21.0,
+   "yld": 1.8,
+   "src": [
+    [
+     "Q3 2026 call",
+     "https://www.fool.com/earnings/call-transcripts/2026/10/27/xylem-xyl-q3-2026-earnings-call-transcript/"
+    ],
+    [
+     "Guidance cut",
+     "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-xylem-q3-2026-profit-holds-but-guidance-cut-hits-shares-93CH-4934641"
+    ],
+    [
+     "Financials",
+     "https://stockanalysis.com/stocks/xyl/financials/"
+    ]
+   ]
+  },
+  {
+   "t": "AWK",
+   "y": "AWK",
+   "tv": "NYSE:AWK",
+   "n": "American Water",
+   "c": "United States",
+   "hq": "Camden, New Jersey",
+   "f": "1886",
+   "site": "https://www.amwater.com",
+   "role": "Supplies the water from the mains",
+   "expo": "Low",
+   "link": "American Water is the largest listed US water utility. A data centre in its area buys water like any other large customer. The company does not publish a data-centre figure, so we treat the link as indirect.",
+   "what": "A regulated utility: it owns pipes, treatment plants and sewers, and public commissions set the prices it can charge. It grows by investing in the network and by buying small municipal systems.",
+   "ceo": "John Griffith",
+   "ceoRole": "President and CEO",
+   "people": [
+    [
+     "David Bowler",
+     "Chief Financial Officer"
+    ],
+    [
+     "Cheryl Norton",
+     "Chief Operating Officer"
+    ]
+   ],
+   "hist": [
+    [
+     "1886",
+     "Founded as the American Water Works and Guarantee Company"
+    ],
+    [
+     "2003",
+     "Bought by the German utility RWE"
+    ],
+    [
+     "2008",
+     "Returns to the New York Stock Exchange"
+    ],
+    [
+     "2025",
+     "John Griffith becomes CEO; merger with Essential Utilities announced in October"
+    ],
+    [
+     "2026",
+     "New Jersey approves the merger in December; closing expected by the end of March 2027"
+    ]
+   ],
+   "plus": [
+    "Prices set by regulators make earnings predictable",
+    "2027 guidance of $6.53 to $6.63 per share, 8% growth",
+    "The merger with Essential Utilities adds scale"
+   ],
+   "minus": [
+    "Free cash flow is negative every year because of investment",
+    "The price is above the median analyst target",
+    "Sensitive to interest rates and to unhappy regulators"
+   ],
+   "view": "Cautious",
+   "why": "A solid company, but the shares already trade above what the median analyst thinks they are worth, and the link with data centres is the weakest of the six.",
+   "change": "More positive below about $135, or if the company starts to disclose data-centre contracts.",
+   "fin": [
+    [
+     2021,
+     3930,
+     null,
+     1263,
+     6.94,
+     2.357,
+     -323
+    ],
+    [
+     2022,
+     3792,
+     null,
+     820,
+     4.51,
+     2.567,
+     -1189
+    ],
+    [
+     2023,
+     4234,
+     null,
+     944,
+     4.89,
+     2.777,
+     -701
+    ],
+    [
+     2024,
+     4684,
+     null,
+     1051,
+     5.39,
+     3.002,
+     -811
+    ],
+    [
+     2025,
+     5140,
+     null,
+     1111,
+     5.69,
+     3.248,
+     -1067
+    ]
+   ],
+   "pe": 26.6,
+   "yld": 2.3,
+   "src": [
+    [
+     "Q3 2026 results",
+     "https://www.sec.gov/Archives/edgar/data/1410636/000141063626000150/ex991-9302026q3pressrelease.htm"
+    ],
+    [
+     "New Jersey approval",
+     "https://roi-nj.com/2026/12/22/industry/energy-utilities/proposed-merger-of-american-water-and-essential-utilities-gets-ok-from-new-jersey-board-of-public-utilities"
+    ],
+    [
+     "Financials",
+     "https://stockanalysis.com/stocks/awk/financials/"
+    ]
+   ]
+  },
+  {
+   "t": "VLTO",
+   "y": "VLTO",
+   "tv": "NYSE:VLTO",
+   "n": "Veralto",
+   "c": "United States",
+   "hq": "Waltham, Massachusetts",
+   "f": "2023",
+   "site": "https://www.veralto.com",
+   "role": "Tests and treats the cooling water",
+   "expo": "Medium",
+   "link": "Data-centre sales doubled in Q3 2026, from a small base the company does not quantify. ChemTreat, its treatment brand, joins projects early to design the water treatment.",
+   "what": "Veralto owns Hach (water testing), ChemTreat (industrial water treatment) and Trojan (UV disinfection), plus a product-marking business with Videojet and Esko. Its water brands keep cooling systems free of scale, corrosion and bacteria.",
+   "ceo": "Jennifer Honeycutt",
+   "ceoRole": "President and CEO",
+   "people": [],
+   "hist": [
+    [
+     "2023",
+     "Spun off from Danaher and listed in New York"
+    ],
+    [
+     "2025",
+     "Launches a $750m share buyback programme in the fourth quarter"
+    ],
+    [
+     "2026",
+     "Buys In-Situ, a water-monitoring specialist, in January; raises its EPS outlook in October"
+    ]
+   ],
+   "plus": [
+    "Operating margin of 23%, the highest of the six",
+    "About 60% of Water Quality revenue is recurring",
+    "Free cash flow above $1bn in 2025"
+   ],
+   "minus": [
+    "Data centres are small and not quantified",
+    "A large part of the group is packaging and marking, not water",
+    "About 29 times earnings"
+   ],
+   "view": "Positive",
+   "why": "High margins, repeat revenue and strong cash flow. We like the business even if the data-centre part stays small, which makes the view less dependent on the theme.",
+   "change": "More negative if water-treatment growth drops below 5% or margins fall.",
+   "fin": [
+    [
+     2021,
+     4700,
+     1039,
+     861,
+     3.5,
+     null,
+     842
+    ],
+    [
+     2022,
+     4870,
+     1122,
+     845,
+     3.43,
+     null,
+     836
+    ],
+    [
+     2023,
+     5021,
+     1153,
+     839,
+     3.4,
+     0.09,
+     909
+    ],
+    [
+     2024,
+     5193,
+     1209,
+     833,
+     3.34,
+     0.38,
+     820
+    ],
+    [
+     2025,
+     5503,
+     1279,
+     940,
+     3.76,
+     0.46,
+     1014
+    ]
+   ],
+   "pe": 28.7,
+   "yld": 0.5,
+   "src": [
+    [
+     "Q3 2026 results",
+     "https://www.sec.gov/Archives/edgar/data/1967680/000196768026000047/vlto-20261029xex991.htm"
+    ],
+    [
+     "Q3 2026 call",
+     "https://www.fool.com/earnings/call-transcripts/2026/10/30/veralto-vlto-q3-2026-earnings-call-transcript/"
+    ],
+    [
+     "Financials",
+     "https://stockanalysis.com/stocks/vlto/financials/"
+    ]
+   ]
+  },
+  {
+   "t": "6370",
+   "y": "6370.T",
+   "tv": "TSE:6370",
+   "n": "Kurita",
+   "c": "Japan",
+   "hq": "Tokyo",
+   "f": "1949",
+   "site": "https://www.kurita-water.com",
+   "role": "Ultrapure and cooling water in Asia",
+   "expo": "Medium",
+   "link": "Kurita supplies cooling-water chemicals and has opened an engineering centre in Phoenix, Arizona to support North American data centres. It does not report data-centre sales separately. Electronics, mostly chip plants, is 42.6% of sales.",
+   "what": "Kurita builds and runs water treatment plants and sells treatment chemicals. Its core skill is ultrapure water for chip factories; the same chemistry protects the cooling systems of factories and data centres.",
+   "ceo": "Hirohiko Ejiri",
+   "ceoRole": "President and Representative Executive Officer",
+   "people": [],
+   "hist": [
+    [
+     "1949",
+     "Founded in Japan to sell boiler-water chemicals"
+    ],
+    [
+     "1951",
+     "Starts building water treatment plants"
+    ],
+    [
+     "2019",
+     "Buys U.S. Water Services"
+    ],
+    [
+     "2023",
+     "Hirohiko Ejiri becomes president in April"
+    ],
+    [
+     "2026",
+     "Business profit margin reaches 14.2% for the year to March"
+    ]
+   ],
+   "plus": [
+    "Present in both chip plants and data-centre cooling",
+    "Business profit margin up from 10.9% to 14.2% in two years",
+    "Dividend raised every year since 2022"
+   ],
+   "minus": [
+    "Net income fell for two years, to ¥16bn",
+    "Operating profit weakened again in the 12 months to September 2026",
+    "Yen shares: a euro investor also carries currency risk"
+   ],
+   "view": "Neutral",
+   "why": "The operating business improves but too little of it reaches net income. We want to see one clean set of results before being positive.",
+   "change": "More positive if net income recovers in the results to March 2027.",
+   "fin": [
+    [
+     2022,
+     288207,
+     32777,
+     18471,
+     164.38,
+     72,
+     -26359
+    ],
+    [
+     2023,
+     344608,
+     37067,
+     20134,
+     179.14,
+     78,
+     -4753
+    ],
+    [
+     2024,
+     384825,
+     41349,
+     29189,
+     259.7,
+     84,
+     21916
+    ],
+    [
+     2025,
+     408888,
+     50822,
+     20305,
+     180.66,
+     92,
+     37901
+    ],
+    [
+     2026,
+     402889,
+     58457,
+     15957,
+     145.33,
+     112,
+     29634
+    ]
+   ],
+   "pe": 24.5,
+   "yld": 2.3,
+   "fy": "Years end in March",
+   "src": [
+    [
+     "Results to March 2026",
+     "https://fs2.magicalir.net/tdnet/2026/6370/20260514534234.pdf"
+    ],
+    [
+     "Data-centre offer",
+     "https://dataintelo.com/report/data-center-water-treatment-market"
+    ],
+    [
+     "Financials",
+     "https://stockanalysis.com/quote/tyo/6370/financials/"
+    ]
+   ]
+  }
+ ],
+ "hyp": [
+  {
+   "id": "H1",
+   "t": "Cooling water beats the broad market",
+   "d": "An equal-weight basket of our six companies does better than the S&P 500, dividends included.",
+   "kind": "basket",
+   "sign": 1,
+   "due": "2027-06-30"
+  },
+  {
+   "id": "H2",
+   "t": "Xylem's fall was too much",
+   "d": "Xylem does better than the average of the six as late projects turn into revenue.",
+   "kind": "stock",
+   "co": "XYL",
+   "sign": 1,
+   "due": "2027-06-30"
+  },
+  {
+   "id": "H3",
+   "t": "American Water is fully priced",
+   "d": "American Water does worse than the average of the six.",
+   "kind": "stock",
+   "co": "AWK",
+   "sign": -1,
+   "due": "2027-06-30"
+  },
+  {
+   "id": "H4",
+   "t": "Data-centre growth is still accelerating Ecolab",
+   "d": "Global High-Tech grows at least 40% organically in the fourth quarter of 2026.",
+   "kind": "manual",
+   "status": "Open",
+   "due": "2027-02-28",
+   "note": "Checked by hand when Ecolab reports, expected in February 2027. Last reading: +63% in Q3."
+  },
+  {
+   "id": "H5",
+   "t": "Veolia delivers for Amazon on time",
+   "d": "The first Mississippi site starts using reclaimed water in 2027.",
+   "kind": "manual",
+   "status": "Open",
+   "due": "2027-12-31",
+   "note": "Checked by hand in each quarterly report."
+  }
+ ],
+ "notes": {}
+}
